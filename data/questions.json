@@ -1,0 +1,6827 @@
+[
+  {
+    "id": 1,
+    "question": "日本の首都はどこ？",
+    "choices": [
+      "大阪",
+      "東京",
+      "京都",
+      "名古屋"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "東京は1868年から日本の首都です。"
+  },
+  {
+    "id": 2,
+    "question": "1年は何日？（うるう年ではない年）",
+    "choices": [
+      "360日",
+      "364日",
+      "365日",
+      "366日"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "平年は365日です。"
+  },
+  {
+    "id": 3,
+    "question": "虹は何色？",
+    "choices": [
+      "5色",
+      "6色",
+      "7色",
+      "8色"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "赤・橙・黄・緑・青・藍・紫の7色です。"
+  },
+  {
+    "id": 4,
+    "question": "日本で一番高い山は？",
+    "choices": [
+      "北岳",
+      "奥穂高岳",
+      "富士山",
+      "槍ヶ岳"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "富士山の標高は3,776mです。"
+  },
+  {
+    "id": 5,
+    "question": "1ダースは何個？",
+    "choices": [
+      "10個",
+      "12個",
+      "15個",
+      "20個"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "1ダースは12個です。"
+  },
+  {
+    "id": 6,
+    "question": "水の化学式は？",
+    "choices": [
+      "CO2",
+      "O2",
+      "H2O",
+      "NaCl"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "水素(H)2つと酸素(O)1つで水(H2O)になります。"
+  },
+  {
+    "id": 7,
+    "question": "地球で一番大きい海は？",
+    "choices": [
+      "大西洋",
+      "インド洋",
+      "太平洋",
+      "北極海"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "太平洋は地球の水面の約46%を占めています。"
+  },
+  {
+    "id": 8,
+    "question": "1週間は何日？",
+    "choices": [
+      "5日",
+      "6日",
+      "7日",
+      "8日"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "月〜日曜日の7日間です。"
+  },
+  {
+    "id": 9,
+    "question": "日本の通貨は何？",
+    "choices": [
+      "ドル",
+      "ユーロ",
+      "ウォン",
+      "円"
+    ],
+    "answer": 3,
+    "difficulty": "easy",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "日本の通貨単位は「円（えん）」です。"
+  },
+  {
+    "id": 10,
+    "question": "太陽はどの方角から昇る？",
+    "choices": [
+      "東",
+      "西",
+      "南",
+      "北"
+    ],
+    "answer": 0,
+    "difficulty": "easy",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "太陽は東から昇り、西に沈みます。"
+  },
+  {
+    "id": 11,
+    "question": "「三角形」の角の数は？",
+    "choices": [
+      "2つ",
+      "3つ",
+      "4つ",
+      "5つ"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "三角形は文字通り3つの角を持ちます。"
+  },
+  {
+    "id": 12,
+    "question": "血液の色は何色？",
+    "choices": [
+      "青",
+      "赤",
+      "緑",
+      "黄"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "血液中のヘモグロビンにより赤色です。"
+  },
+  {
+    "id": 13,
+    "question": "日本の国旗の中心にあるのは？",
+    "choices": [
+      "星",
+      "月",
+      "太陽",
+      "丸"
+    ],
+    "answer": 3,
+    "difficulty": "easy",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "日の丸（赤い丸）が中央にあります。"
+  },
+  {
+    "id": 14,
+    "question": "「100 ÷ 4」の答えは？",
+    "choices": [
+      "20",
+      "25",
+      "30",
+      "50"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "100÷4＝25です。"
+  },
+  {
+    "id": 15,
+    "question": "氷は何度で溶ける？",
+    "choices": [
+      "−10℃",
+      "0℃",
+      "10℃",
+      "100℃"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "水は0℃で凝固点に達します。"
+  },
+  {
+    "id": 101,
+    "question": "「吾輩は猫である」の作者は？",
+    "choices": [
+      "芥川龍之介",
+      "太宰治",
+      "夏目漱石",
+      "三島由紀夫"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "夏目漱石の代表作で、1905年に発表されました。"
+  },
+  {
+    "id": 102,
+    "question": "太陽系で一番大きい惑星は？",
+    "choices": [
+      "土星",
+      "木星",
+      "天王星",
+      "海王星"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "木星は太陽系最大の惑星で、地球の約11倍の直径があります。"
+  },
+  {
+    "id": 103,
+    "question": "人間の体の骨の数は約何本？",
+    "choices": [
+      "約150本",
+      "約206本",
+      "約300本",
+      "約350本"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "成人の骨は約206本です。赤ちゃんは約300本あります。"
+  },
+  {
+    "id": 104,
+    "question": "「E=mc²」を提唱した科学者は？",
+    "choices": [
+      "ニュートン",
+      "アインシュタイン",
+      "ガリレオ",
+      "ホーキング"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "アインシュタインの特殊相対性理論の公式です。"
+  },
+  {
+    "id": 105,
+    "question": "日本で一番大きい湖は？",
+    "choices": [
+      "琵琶湖",
+      "霞ヶ浦",
+      "サロマ湖",
+      "猪苗代湖"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "琵琶湖は約670km²で日本最大の湖です。"
+  },
+  {
+    "id": 106,
+    "question": "世界で一番長い川は？",
+    "choices": [
+      "アマゾン川",
+      "ナイル川",
+      "長江",
+      "ミシシッピ川"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "ナイル川は約6,650kmで世界最長の川です。"
+  },
+  {
+    "id": 107,
+    "question": "1光年は何を表す単位？",
+    "choices": [
+      "時間",
+      "距離",
+      "速さ",
+      "明るさ"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "光が1年間に進む距離で、約9.46兆kmです。"
+  },
+  {
+    "id": 108,
+    "question": "日本の県で面積が最も大きいのは？",
+    "choices": [
+      "岩手県",
+      "長野県",
+      "福島県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "都道府県で最大は北海道ですが、県では岩手県が最大です。"
+  },
+  {
+    "id": 109,
+    "question": "「ピアノ」の正式名称は？",
+    "choices": [
+      "ピアノフォルテ",
+      "クラヴィコード",
+      "チェンバロ",
+      "ハープシコード"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "ピアノフォルテ（弱音と強音）という意味です。"
+  },
+  {
+    "id": 110,
+    "question": "世界で一番小さい国は？",
+    "choices": [
+      "モナコ",
+      "バチカン市国",
+      "サンマリノ",
+      "リヒテンシュタイン"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "バチカン市国は面積約0.44km²で世界最小の国です。"
+  },
+  {
+    "id": 111,
+    "question": "ダイヤモンドのモース硬度は？",
+    "choices": [
+      "8",
+      "9",
+      "10",
+      "15"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "モース硬度10で、天然鉱物で最も硬い物質です。"
+  },
+  {
+    "id": 112,
+    "question": "「源氏物語」を書いたのは誰？",
+    "choices": [
+      "清少納言",
+      "紫式部",
+      "和泉式部",
+      "小野小町"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "紫式部が平安時代中期に書いた長編小説です。"
+  },
+  {
+    "id": 113,
+    "question": "月が地球の周りを一周するのにかかる日数は？",
+    "choices": [
+      "約7日",
+      "約14日",
+      "約27日",
+      "約30日"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "月の公転周期は約27.3日です。"
+  },
+  {
+    "id": 114,
+    "question": "「鉄腕アトム」の作者は？",
+    "choices": [
+      "藤子不二雄",
+      "手塚治虫",
+      "赤塚不二夫",
+      "石ノ森章太郎"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "手塚治虫の代表作で、1952年から連載されました。"
+  },
+  {
+    "id": 115,
+    "question": "地球の直径は約何km？",
+    "choices": [
+      "約6,400km",
+      "約12,700km",
+      "約25,000km",
+      "約40,000km"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "general",
+    "timeLimit": 10,
+    "explanation": "地球の赤道直径は約12,742kmです。"
+  },
+  {
+    "id": 201,
+    "question": "フランス革命が起きた年は？",
+    "choices": [
+      "1776年",
+      "1789年",
+      "1804年",
+      "1815年"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "genre": "general",
+    "timeLimit": 12,
+    "explanation": "1789年7月14日のバスティーユ襲撃から始まりました。"
+  },
+  {
+    "id": 202,
+    "question": "日本国憲法が施行された年は？",
+    "choices": [
+      "1945年",
+      "1946年",
+      "1947年",
+      "1948年"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "general",
+    "timeLimit": 12,
+    "explanation": "1947年5月3日に施行されました。"
+  },
+  {
+    "id": 203,
+    "question": "「白夜」が起きる主な原因は？",
+    "choices": [
+      "地球の公転",
+      "地軸の傾き",
+      "月の影響",
+      "太陽の大きさ"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "genre": "general",
+    "timeLimit": 12,
+    "explanation": "地軸が約23.4度傾いているため、高緯度地域で白夜が起きます。"
+  },
+  {
+    "id": 204,
+    "question": "日本で最初の元号は？",
+    "choices": [
+      "大化",
+      "白雉",
+      "朱鳥",
+      "慶雲"
+    ],
+    "answer": 0,
+    "difficulty": "hard",
+    "genre": "general",
+    "timeLimit": 12,
+    "explanation": "645年に制定された「大化」が最初の元号です。"
+  },
+  {
+    "id": 205,
+    "question": "世界で最も深い海溝は？",
+    "choices": [
+      "トンガ海溝",
+      "マリアナ海溝",
+      "日本海溝",
+      "フィリピン海溝"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "genre": "general",
+    "timeLimit": 12,
+    "explanation": "マリアナ海溝のチャレンジャー海淵は約10,920mです。"
+  },
+  {
+    "id": 206,
+    "question": "光の三原色をすべて混ぜると何色になる？",
+    "choices": [
+      "黒",
+      "白",
+      "灰色",
+      "透明"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "genre": "general",
+    "timeLimit": 12,
+    "explanation": "光の三原色（赤・緑・青）を混ぜると白。色の三原色とは異なります。"
+  },
+  {
+    "id": 207,
+    "question": "元素記号「Au」は何の元素？",
+    "choices": [
+      "銀",
+      "銅",
+      "金",
+      "アルミニウム"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "general",
+    "timeLimit": 12,
+    "explanation": "ラテン語の「Aurum」（輝くもの）に由来します。"
+  },
+  {
+    "id": 208,
+    "question": "シュレーディンガーの猫が示す概念は？",
+    "choices": [
+      "量子もつれ",
+      "重ね合わせ",
+      "不確定性原理",
+      "波動関数の収縮"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "genre": "general",
+    "timeLimit": 12,
+    "explanation": "観測するまで生と死の状態が重ね合わせにあるという思考実験です。"
+  },
+  {
+    "id": 209,
+    "question": "「コギト・エルゴ・スム」を唱えた哲学者は？",
+    "choices": [
+      "ソクラテス",
+      "デカルト",
+      "カント",
+      "ニーチェ"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "genre": "general",
+    "timeLimit": 12,
+    "explanation": "「我思う、ゆえに我あり」はデカルトの命題です。"
+  },
+  {
+    "id": 210,
+    "question": "「マグナ・カルタ」が制定された年は？",
+    "choices": [
+      "1066年",
+      "1215年",
+      "1453年",
+      "1492年"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "genre": "general",
+    "timeLimit": 12,
+    "explanation": "1215年にイングランドで制定された大憲章です。"
+  },
+  {
+    "id": 211,
+    "question": "ヒッグス粒子が発見された年は？",
+    "choices": [
+      "2008年",
+      "2010年",
+      "2012年",
+      "2015年"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "general",
+    "timeLimit": 12,
+    "explanation": "2012年にCERNのLHCで発見されました。"
+  },
+  {
+    "id": 212,
+    "question": "フェルマーの最終定理を証明した数学者は？",
+    "choices": [
+      "オイラー",
+      "ガウス",
+      "ワイルズ",
+      "ラマヌジャン"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "general",
+    "timeLimit": 12,
+    "explanation": "アンドリュー・ワイルズが1995年に証明しました。"
+  },
+  {
+    "id": 213,
+    "question": "日本の人口が1億人を超えたのは何年頃？",
+    "choices": [
+      "1950年頃",
+      "1960年頃",
+      "1967年頃",
+      "1975年頃"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "general",
+    "timeLimit": 12,
+    "explanation": "1967年に日本の人口が1億人を突破しました。"
+  },
+  {
+    "id": 214,
+    "question": "「ロゼッタストーン」に刻まれている言語は何種類？",
+    "choices": [
+      "2種類",
+      "3種類",
+      "4種類",
+      "5種類"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "genre": "general",
+    "timeLimit": 12,
+    "explanation": "古代エジプト語の象形文字、民衆文字、ギリシャ語の3種類です。"
+  },
+  {
+    "id": 215,
+    "question": "量子コンピュータの基本単位は？",
+    "choices": [
+      "ビット",
+      "バイト",
+      "キュービット",
+      "ニット"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "general",
+    "timeLimit": 12,
+    "explanation": "量子ビット（キュービット/qubit）が基本単位です。"
+  },
+  {
+    "id": 301,
+    "question": "水の化学式は？",
+    "choices": [
+      "H2O",
+      "CO2",
+      "NaCl",
+      "O2"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "chemistry",
+    "timeLimit": 10,
+    "explanation": "水素2つと酸素1つで水（H2O）になります。"
+  },
+  {
+    "id": 302,
+    "question": "食塩の化学式は？",
+    "choices": [
+      "KCl",
+      "NaCl",
+      "CaCl2",
+      "MgCl2"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "chemistry",
+    "timeLimit": 10,
+    "explanation": "塩化ナトリウム（NaCl）が食塩の主成分です。"
+  },
+  {
+    "id": 303,
+    "question": "酸素の元素記号は？",
+    "choices": [
+      "O",
+      "Ox",
+      "Og",
+      "Os"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "chemistry",
+    "timeLimit": 10,
+    "explanation": "酸素はOxygen、元素記号はOです。"
+  },
+  {
+    "id": 304,
+    "question": "pH7は何性？",
+    "choices": [
+      "酸性",
+      "中性",
+      "塩基性",
+      "両性"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "chemistry",
+    "timeLimit": 10,
+    "explanation": "pH7は中性、7より小さいと酸性、大きいと塩基性です。"
+  },
+  {
+    "id": 305,
+    "question": "鉄の元素記号は？",
+    "choices": [
+      "Ir",
+      "In",
+      "Fe",
+      "Fr"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "chemistry",
+    "timeLimit": 10,
+    "explanation": "ラテン語のFerrum（フェルム）からFeです。"
+  },
+  {
+    "id": 306,
+    "question": "二酸化炭素の化学式は？",
+    "choices": [
+      "CO",
+      "CO2",
+      "C2O",
+      "CO3"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "chemistry",
+    "timeLimit": 10,
+    "explanation": "炭素1つと酸素2つでCO2です。"
+  },
+  {
+    "id": 307,
+    "question": "周期表で原子番号1の元素は？",
+    "choices": [
+      "ヘリウム",
+      "水素",
+      "リチウム",
+      "酸素"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "chemistry",
+    "timeLimit": 10,
+    "explanation": "水素（H）は最も軽い元素で原子番号1です。"
+  },
+  {
+    "id": 308,
+    "question": "ダイヤモンドと鉛筆の芯の共通成分は？",
+    "choices": [
+      "鉄",
+      "炭素",
+      "シリコン",
+      "アルミニウム"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "chemistry",
+    "timeLimit": 10,
+    "explanation": "どちらも炭素（C）の同素体です。"
+  },
+  {
+    "id": 309,
+    "question": "アボガドロ定数は約何個？",
+    "choices": [
+      "6.02×10²³",
+      "3.14×10²³",
+      "9.81×10²³",
+      "1.38×10²³"
+    ],
+    "answer": 0,
+    "difficulty": "hard",
+    "genre": "chemistry",
+    "timeLimit": 12,
+    "explanation": "1molあたりの粒子数は約6.02×10²³個です。"
+  },
+  {
+    "id": 310,
+    "question": "エタノールの化学式は？",
+    "choices": [
+      "CH3OH",
+      "C2H5OH",
+      "C3H7OH",
+      "C6H12O6"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "genre": "chemistry",
+    "timeLimit": 12,
+    "explanation": "エタノール（エチルアルコール）はC2H5OHです。"
+  },
+  {
+    "id": 311,
+    "question": "希ガスに該当しないのは？",
+    "choices": [
+      "ヘリウム",
+      "ネオン",
+      "窒素",
+      "アルゴン"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "chemistry",
+    "timeLimit": 10,
+    "explanation": "窒素は希ガスではなく、第15族の元素です。"
+  },
+  {
+    "id": 312,
+    "question": "硫酸の化学式は？",
+    "choices": [
+      "HCl",
+      "H2SO4",
+      "HNO3",
+      "H3PO4"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "genre": "chemistry",
+    "timeLimit": 12,
+    "explanation": "硫酸はH2SO4で表されます。"
+  },
+  {
+    "id": 313,
+    "question": "金の元素記号は？",
+    "choices": [
+      "Ag",
+      "Au",
+      "Go",
+      "Gd"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "chemistry",
+    "timeLimit": 10,
+    "explanation": "ラテン語のAurum（金）からAuです。"
+  },
+  {
+    "id": 314,
+    "question": "メタンの化学式は？",
+    "choices": [
+      "CH4",
+      "C2H6",
+      "C3H8",
+      "C4H10"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "chemistry",
+    "timeLimit": 10,
+    "explanation": "最も単純な炭化水素で、炭素1つと水素4つです。"
+  },
+  {
+    "id": 315,
+    "question": "ベンゼンの分子式は？",
+    "choices": [
+      "C5H6",
+      "C6H6",
+      "C6H12",
+      "C7H8"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "genre": "chemistry",
+    "timeLimit": 12,
+    "explanation": "ベンゼンは6つの炭素と6つの水素からなる環状化合物です。"
+  },
+  {
+    "id": 401,
+    "question": "「Apple」の日本語の意味は？",
+    "choices": [
+      "みかん",
+      "りんご",
+      "ぶどう",
+      "もも"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "english",
+    "timeLimit": 10,
+    "explanation": "Appleはりんごです。"
+  },
+  {
+    "id": 402,
+    "question": "「Thank you」の日本語の意味は？",
+    "choices": [
+      "さようなら",
+      "おはよう",
+      "ありがとう",
+      "すみません"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "genre": "english",
+    "timeLimit": 10,
+    "explanation": "Thank you = ありがとう。"
+  },
+  {
+    "id": 403,
+    "question": "「I ___ a student.」空欄に入る語は？",
+    "choices": [
+      "is",
+      "am",
+      "are",
+      "be"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "english",
+    "timeLimit": 10,
+    "explanation": "主語がIのときはamを使います。"
+  },
+  {
+    "id": 404,
+    "question": "「Dog」の日本語の意味は？",
+    "choices": [
+      "猫",
+      "犬",
+      "鳥",
+      "魚"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "english",
+    "timeLimit": 10,
+    "explanation": "Dogは犬です。"
+  },
+  {
+    "id": 405,
+    "question": "「Good morning」の日本語の意味は？",
+    "choices": [
+      "こんにちは",
+      "おはよう",
+      "こんばんは",
+      "おやすみ"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "english",
+    "timeLimit": 10,
+    "explanation": "Good morning = おはようございます。"
+  },
+  {
+    "id": 406,
+    "question": "「She ___ to school every day.」空欄に入る語は？",
+    "choices": [
+      "go",
+      "goes",
+      "going",
+      "went"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "english",
+    "timeLimit": 10,
+    "explanation": "三人称単数現在形なのでgoesです。"
+  },
+  {
+    "id": 407,
+    "question": "「Beautiful」の日本語の意味は？",
+    "choices": [
+      "大きい",
+      "速い",
+      "美しい",
+      "悲しい"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "genre": "english",
+    "timeLimit": 10,
+    "explanation": "Beautiful = 美しい。"
+  },
+  {
+    "id": 408,
+    "question": "「I have ___ eaten lunch.」空欄に入る語は？",
+    "choices": [
+      "yet",
+      "already",
+      "still",
+      "never"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "english",
+    "timeLimit": 10,
+    "explanation": "肯定文の現在完了形ではalreadyを使います。"
+  },
+  {
+    "id": 409,
+    "question": "「Knowledge」の日本語の意味は？",
+    "choices": [
+      "力",
+      "知識",
+      "経験",
+      "技術"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "english",
+    "timeLimit": 10,
+    "explanation": "Knowledge = 知識。"
+  },
+  {
+    "id": 410,
+    "question": "「If I ___ you, I would study harder.」空欄に入る語は？",
+    "choices": [
+      "am",
+      "was",
+      "were",
+      "be"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "english",
+    "timeLimit": 12,
+    "explanation": "仮定法過去ではwereを使います。"
+  },
+  {
+    "id": 411,
+    "question": "「Sophisticated」の日本語の意味は？",
+    "choices": [
+      "単純な",
+      "洗練された",
+      "退屈な",
+      "危険な"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "genre": "english",
+    "timeLimit": 12,
+    "explanation": "Sophisticated = 洗練された、高度な。"
+  },
+  {
+    "id": 412,
+    "question": "「Ambiguous」の日本語の意味は？",
+    "choices": [
+      "明確な",
+      "曖昧な",
+      "巨大な",
+      "正確な"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "genre": "english",
+    "timeLimit": 12,
+    "explanation": "Ambiguous = 曖昧な、多義的な。"
+  },
+  {
+    "id": 413,
+    "question": "「He suggested that she ___ the meeting.」空欄に入る語は？",
+    "choices": [
+      "attends",
+      "attended",
+      "attend",
+      "attending"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "english",
+    "timeLimit": 12,
+    "explanation": "suggest that + 主語 + 原形不定詞（仮定法現在）。"
+  },
+  {
+    "id": 414,
+    "question": "「Ubiquitous」の日本語の意味は？",
+    "choices": [
+      "珍しい",
+      "遍在する",
+      "限定的な",
+      "巨大な"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "genre": "english",
+    "timeLimit": 12,
+    "explanation": "Ubiquitous = どこにでもある、遍在する。"
+  },
+  {
+    "id": 415,
+    "question": "「The book ___ I read was interesting.」空欄に入る語は？",
+    "choices": [
+      "who",
+      "which",
+      "what",
+      "where"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "english",
+    "timeLimit": 10,
+    "explanation": "先行詞が物の場合、関係代名詞whichを使います。"
+  },
+  {
+    "id": 501,
+    "question": "「Hola」の日本語の意味は？",
+    "choices": [
+      "さようなら",
+      "ありがとう",
+      "こんにちは",
+      "すみません"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "genre": "spanish",
+    "timeLimit": 10,
+    "explanation": "Hola（オラ）= こんにちは。"
+  },
+  {
+    "id": 502,
+    "question": "「Gracias」の日本語の意味は？",
+    "choices": [
+      "おはよう",
+      "ありがとう",
+      "ごめんなさい",
+      "お願い"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "spanish",
+    "timeLimit": 10,
+    "explanation": "Gracias（グラシアス）= ありがとう。"
+  },
+  {
+    "id": 503,
+    "question": "「Gato」の日本語の意味は？",
+    "choices": [
+      "犬",
+      "猫",
+      "鳥",
+      "魚"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "spanish",
+    "timeLimit": 10,
+    "explanation": "Gato（ガト）= 猫。"
+  },
+  {
+    "id": 504,
+    "question": "「Agua」の日本語の意味は？",
+    "choices": [
+      "火",
+      "風",
+      "水",
+      "土"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "genre": "spanish",
+    "timeLimit": 10,
+    "explanation": "Agua（アグア）= 水。"
+  },
+  {
+    "id": 505,
+    "question": "「Buenos días」の日本語の意味は？",
+    "choices": [
+      "こんばんは",
+      "おはよう",
+      "おやすみ",
+      "さようなら"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "spanish",
+    "timeLimit": 10,
+    "explanation": "Buenos días（ブエノス ディアス）= おはようございます。"
+  },
+  {
+    "id": 506,
+    "question": "「Yo ___ estudiante.」空欄に入る語は？",
+    "choices": [
+      "es",
+      "soy",
+      "eres",
+      "son"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "spanish",
+    "timeLimit": 10,
+    "explanation": "Yo（私）の場合はsoyを使います。"
+  },
+  {
+    "id": 507,
+    "question": "「Corazón」の日本語の意味は？",
+    "choices": [
+      "頭",
+      "手",
+      "心臓/心",
+      "足"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "spanish",
+    "timeLimit": 10,
+    "explanation": "Corazón（コラソン）= 心臓、心。"
+  },
+  {
+    "id": 508,
+    "question": "「Mariposa」の日本語の意味は？",
+    "choices": [
+      "蝶",
+      "花",
+      "鳥",
+      "星"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "spanish",
+    "timeLimit": 10,
+    "explanation": "Mariposa（マリポサ）= 蝶。"
+  },
+  {
+    "id": 509,
+    "question": "「Ella ___ una canción.」（彼女は歌を歌う）空欄に入る語は？",
+    "choices": [
+      "canto",
+      "cantas",
+      "canta",
+      "cantan"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "spanish",
+    "timeLimit": 10,
+    "explanation": "三人称単数なのでcantaです。"
+  },
+  {
+    "id": 510,
+    "question": "「Biblioteca」の日本語の意味は？",
+    "choices": [
+      "本屋",
+      "図書館",
+      "学校",
+      "病院"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "spanish",
+    "timeLimit": 10,
+    "explanation": "Biblioteca（ビブリオテカ）= 図書館。"
+  },
+  {
+    "id": 511,
+    "question": "「Me gustaría ___」（〜したいのですが）空欄に入る不定詞は？",
+    "choices": [
+      "comiendo",
+      "comer",
+      "como",
+      "comí"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "genre": "spanish",
+    "timeLimit": 12,
+    "explanation": "gustaría の後は不定詞（原形）のcomerが来ます。"
+  },
+  {
+    "id": 512,
+    "question": "「Serendipidad」の日本語の意味は？",
+    "choices": [
+      "偶然の幸運",
+      "必然",
+      "悲劇",
+      "冒険"
+    ],
+    "answer": 0,
+    "difficulty": "hard",
+    "genre": "spanish",
+    "timeLimit": 12,
+    "explanation": "偶然の幸運な発見、セレンディピティです。"
+  },
+  {
+    "id": 513,
+    "question": "「Nosotros ___ español.」空欄に入る語は？",
+    "choices": [
+      "hablo",
+      "hablas",
+      "habla",
+      "hablamos"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "spanish",
+    "timeLimit": 10,
+    "explanation": "Nosotros（私たち）の場合はhablamosです。"
+  },
+  {
+    "id": 514,
+    "question": "「Amistad」の日本語の意味は？",
+    "choices": [
+      "愛",
+      "友情",
+      "家族",
+      "平和"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "spanish",
+    "timeLimit": 10,
+    "explanation": "Amistad（アミスタッド）= 友情。"
+  },
+  {
+    "id": 515,
+    "question": "「Estrella」の日本語の意味は？",
+    "choices": [
+      "月",
+      "太陽",
+      "星",
+      "雲"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "genre": "spanish",
+    "timeLimit": 10,
+    "explanation": "Estrella（エストレージャ）= 星。"
+  },
+  {
+    "id": 601,
+    "question": "「モナ・リザ」を描いた画家は？",
+    "choices": [
+      "ミケランジェロ",
+      "ラファエロ",
+      "レオナルド・ダ・ヴィンチ",
+      "ボッティチェリ"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "art",
+    "timeLimit": 10,
+    "explanation": "レオナルド・ダ・ヴィンチが16世紀初頭に描きました。"
+  },
+  {
+    "id": 602,
+    "question": "「叫び」を描いた画家は？",
+    "choices": [
+      "ゴッホ",
+      "ムンク",
+      "ピカソ",
+      "ダリ"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "art",
+    "timeLimit": 10,
+    "explanation": "エドヴァルド・ムンクが1893年に描きました。"
+  },
+  {
+    "id": 603,
+    "question": "「ひまわり」を描いた画家は？",
+    "choices": [
+      "モネ",
+      "ルノワール",
+      "ゴッホ",
+      "セザンヌ"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "genre": "art",
+    "timeLimit": 10,
+    "explanation": "ゴッホの代表作で、アルル時代に描かれました。"
+  },
+  {
+    "id": 604,
+    "question": "「キュビスム」を始めた画家は？",
+    "choices": [
+      "ダリ",
+      "カンディンスキー",
+      "ピカソ",
+      "ウォーホル"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "art",
+    "timeLimit": 10,
+    "explanation": "ピカソとブラックがキュビスムを創始しました。"
+  },
+  {
+    "id": 605,
+    "question": "「印象派」の名前の由来となった作品は？",
+    "choices": [
+      "睡蓮",
+      "印象・日の出",
+      "星月夜",
+      "落穂拾い"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "art",
+    "timeLimit": 10,
+    "explanation": "モネの「印象・日の出」から印象派と名付けられました。"
+  },
+  {
+    "id": 606,
+    "question": "「ゲルニカ」を描いた画家は？",
+    "choices": [
+      "ダリ",
+      "ミロ",
+      "ピカソ",
+      "マティス"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "art",
+    "timeLimit": 10,
+    "explanation": "ピカソが1937年にスペイン内戦を題材に描きました。"
+  },
+  {
+    "id": 607,
+    "question": "「浮世絵」の代表的な画家「葛飾北斎」の代表作は？",
+    "choices": [
+      "東海道五十三次",
+      "富嶽三十六景",
+      "見返り美人図",
+      "鳥獣戯画"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "art",
+    "timeLimit": 10,
+    "explanation": "「富嶽三十六景」の「神奈川沖浪裏」は世界的に有名です。"
+  },
+  {
+    "id": 608,
+    "question": "「最後の晩餐」を描いた画家は？",
+    "choices": [
+      "ミケランジェロ",
+      "レオナルド・ダ・ヴィンチ",
+      "ラファエロ",
+      "カラヴァッジョ"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "art",
+    "timeLimit": 10,
+    "explanation": "レオナルド・ダ・ヴィンチがミラノの修道院に描きました。"
+  },
+  {
+    "id": 609,
+    "question": "「ポップアート」の代表的アーティストは？",
+    "choices": [
+      "バンクシー",
+      "ウォーホル",
+      "バスキア",
+      "キース・ヘリング"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "art",
+    "timeLimit": 10,
+    "explanation": "アンディ・ウォーホルはキャンベルスープ缶で有名です。"
+  },
+  {
+    "id": 610,
+    "question": "「考える人」を制作した彫刻家は？",
+    "choices": [
+      "ミケランジェロ",
+      "ドナテロ",
+      "ロダン",
+      "ベルニーニ"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "art",
+    "timeLimit": 10,
+    "explanation": "オーギュスト・ロダンの代表作です。"
+  },
+  {
+    "id": 611,
+    "question": "「真珠の耳飾りの少女」の作者は？",
+    "choices": [
+      "レンブラント",
+      "フェルメール",
+      "ルーベンス",
+      "ハルス"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "genre": "art",
+    "timeLimit": 12,
+    "explanation": "フェルメールが1665年頃に描いた名作です。"
+  },
+  {
+    "id": 612,
+    "question": "色の三原色（減法混色）は？",
+    "choices": [
+      "赤・青・黄",
+      "赤・緑・青",
+      "シアン・マゼンタ・イエロー",
+      "黒・白・灰"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "art",
+    "timeLimit": 12,
+    "explanation": "印刷などの減法混色ではCMY（シアン・マゼンタ・イエロー）です。"
+  },
+  {
+    "id": 613,
+    "question": "ルネサンスの三大巨匠に含まれないのは？",
+    "choices": [
+      "ダ・ヴィンチ",
+      "ミケランジェロ",
+      "ラファエロ",
+      "レンブラント"
+    ],
+    "answer": 3,
+    "difficulty": "hard",
+    "genre": "art",
+    "timeLimit": 12,
+    "explanation": "レンブラントはバロック期のオランダの画家です。"
+  },
+  {
+    "id": 614,
+    "question": "「睡蓮」を描き続けた画家は？",
+    "choices": [
+      "ルノワール",
+      "モネ",
+      "ドガ",
+      "マネ"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "art",
+    "timeLimit": 10,
+    "explanation": "モネは晩年、自宅の庭の睡蓮を約250点描きました。"
+  },
+  {
+    "id": 615,
+    "question": "日本の国宝「鳥獣戯画」がある寺は？",
+    "choices": [
+      "金閣寺",
+      "銀閣寺",
+      "高山寺",
+      "東大寺"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "art",
+    "timeLimit": 12,
+    "explanation": "京都の高山寺に伝わる絵巻物です。"
+  },
+  {
+    "id": 701,
+    "question": "世界で一番高い建物は？（2024年時点）",
+    "choices": [
+      "上海タワー",
+      "東京スカイツリー",
+      "ブルジュ・ハリファ",
+      "ワン・ワールドトレードセンター"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "gossip",
+    "timeLimit": 10,
+    "explanation": "ドバイのブルジュ・ハリファは高さ828mです。"
+  },
+  {
+    "id": 702,
+    "question": "TikTokの運営会社はどこの国？",
+    "choices": [
+      "アメリカ",
+      "韓国",
+      "中国",
+      "日本"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "genre": "gossip",
+    "timeLimit": 10,
+    "explanation": "中国のByteDance（バイトダンス）が運営しています。"
+  },
+  {
+    "id": 703,
+    "question": "世界で最も登録者数が多いYouTubeチャンネルは？（2024年）",
+    "choices": [
+      "PewDiePie",
+      "MrBeast",
+      "T-Series",
+      "Cocomelon"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "gossip",
+    "timeLimit": 10,
+    "explanation": "MrBeast（ミスタービースト）が最多登録者数です。"
+  },
+  {
+    "id": 704,
+    "question": "「鬼滅の刃」の主人公の名前は？",
+    "choices": [
+      "我妻善逸",
+      "竈門炭治郎",
+      "冨岡義勇",
+      "嘴平伊之助"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "gossip",
+    "timeLimit": 10,
+    "explanation": "竈門炭治郎（かまど たんじろう）が主人公です。"
+  },
+  {
+    "id": 705,
+    "question": "世界一売れたゲームソフトは？（2024年時点）",
+    "choices": [
+      "スーパーマリオブラザーズ",
+      "テトリス",
+      "マインクラフト",
+      "GTA V"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "gossip",
+    "timeLimit": 10,
+    "explanation": "マインクラフトは3億本以上を販売しています。"
+  },
+  {
+    "id": 706,
+    "question": "Instagramの親会社は？",
+    "choices": [
+      "Google",
+      "Apple",
+      "Meta",
+      "Microsoft"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "genre": "gossip",
+    "timeLimit": 10,
+    "explanation": "Meta（旧Facebook）がInstagramを所有しています。"
+  },
+  {
+    "id": 707,
+    "question": "世界で一番人口が多い国は？（2024年時点）",
+    "choices": [
+      "中国",
+      "インド",
+      "アメリカ",
+      "インドネシア"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "gossip",
+    "timeLimit": 10,
+    "explanation": "2023年にインドが中国を抜いて世界一になりました。"
+  },
+  {
+    "id": 708,
+    "question": "「ワンピース」の作者は？",
+    "choices": [
+      "岸本斉史",
+      "鳥山明",
+      "尾田栄一郎",
+      "冨樫義博"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "genre": "gossip",
+    "timeLimit": 10,
+    "explanation": "尾田栄一郎先生が1997年から連載中です。"
+  },
+  {
+    "id": 709,
+    "question": "ChatGPTを開発した会社は？",
+    "choices": [
+      "Google",
+      "OpenAI",
+      "Microsoft",
+      "Apple"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "gossip",
+    "timeLimit": 10,
+    "explanation": "OpenAIが2022年に公開しました。"
+  },
+  {
+    "id": 710,
+    "question": "世界で最もフォロワーが多いインスタグラムアカウントは？",
+    "choices": [
+      "クリスティアーノ・ロナウド",
+      "Instagram公式",
+      "カイリー・ジェンナー",
+      "リオネル・メッシ"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "gossip",
+    "timeLimit": 10,
+    "explanation": "クリスティアーノ・ロナウドが最多フォロワー数です。"
+  },
+  {
+    "id": 711,
+    "question": "Netflix発祥の国はどこ？",
+    "choices": [
+      "イギリス",
+      "アメリカ",
+      "カナダ",
+      "日本"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "gossip",
+    "timeLimit": 10,
+    "explanation": "1997年にアメリカで設立されました。"
+  },
+  {
+    "id": 712,
+    "question": "「進撃の巨人」の主人公は？",
+    "choices": [
+      "リヴァイ",
+      "ミカサ",
+      "エレン",
+      "アルミン"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "genre": "gossip",
+    "timeLimit": 10,
+    "explanation": "エレン・イェーガーが主人公です。"
+  },
+  {
+    "id": 713,
+    "question": "世界で最も視聴されたYouTube動画は？",
+    "choices": [
+      "Gangnam Style",
+      "Despacito",
+      "Baby Shark Dance",
+      "See You Again"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "gossip",
+    "timeLimit": 12,
+    "explanation": "Baby Shark Danceが140億回以上再生されています。"
+  },
+  {
+    "id": 714,
+    "question": "ビットコインの考案者の名前は？",
+    "choices": [
+      "イーロン・マスク",
+      "サトシ・ナカモト",
+      "ビル・ゲイツ",
+      "スティーブ・ジョブズ"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "gossip",
+    "timeLimit": 10,
+    "explanation": "サトシ・ナカモトという匿名の人物が2008年に論文を発表しました。"
+  },
+  {
+    "id": 715,
+    "question": "2024年パリオリンピックの次の夏季五輪開催地は？",
+    "choices": [
+      "東京",
+      "ロサンゼルス",
+      "ロンドン",
+      "ブリスベン"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "gossip",
+    "timeLimit": 10,
+    "explanation": "2028年はロサンゼルスで開催予定です。"
+  },
+  {
+    "question": "「相殺」の正しい読み方は？",
+    "choices": [
+      "そうさつ",
+      "そうさい",
+      "あいさつ",
+      "あいさい"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "japanese",
+    "timeLimit": 10,
+    "explanation": "「相殺」は「そうさい」と読みます。",
+    "id": 716
+  },
+  {
+    "question": "四字熟語「以心伝〇」空欄に入る漢字は？",
+    "choices": [
+      "信",
+      "真",
+      "心",
+      "新"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "genre": "japanese",
+    "timeLimit": 8,
+    "explanation": "「以心伝心（いしんでんしん）」：心から心へ伝えること。",
+    "id": 717
+  },
+  {
+    "question": "「怪しい」の正しい送り仮名は？",
+    "choices": [
+      "怪しい",
+      "怪やしい",
+      "怪らしい",
+      "怪わしい"
+    ],
+    "answer": 0,
+    "difficulty": "easy",
+    "genre": "japanese",
+    "timeLimit": 8,
+    "explanation": "「あやしい」は「怪しい」と書きます。",
+    "id": 718
+  },
+  {
+    "question": "「かんぺき」の正しい漢字はどれ？",
+    "choices": [
+      "完壁",
+      "完僻",
+      "完璧",
+      "完癖"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "japanese",
+    "timeLimit": 10,
+    "explanation": "下の部分は「土」ではなく「玉」の「完璧」が正解です。",
+    "id": 719
+  },
+  {
+    "question": "「行く」の謙譲語（自分をへりくだる言葉）はどれ？",
+    "choices": [
+      "いらっしゃる",
+      "おいでになる",
+      "参る",
+      "行かれる"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "japanese",
+    "timeLimit": 10,
+    "explanation": "「参る」や「伺う」が「行く」の謙譲語です。",
+    "id": 720
+  },
+  {
+    "question": "ことわざ「情けは人の為ならず」の正しい意味は？",
+    "choices": [
+      "人に情けをかけるべきではない",
+      "情けをかけると甘やかすことになる",
+      "人に親切にすれば巡り巡って自分に返ってくる",
+      "他人のために生きるべきだ"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "japanese",
+    "timeLimit": 12,
+    "explanation": "他人に親切にすると、結果的に自分にも良い報いが来るという意味です。",
+    "id": 721
+  },
+  {
+    "question": "「脆弱」の正しい読み方は？",
+    "choices": [
+      "きじゃく",
+      "ききょう",
+      "ぜいじゃく",
+      "ひんじゃく"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "japanese",
+    "timeLimit": 10,
+    "explanation": "もろくて弱いことを「脆弱（ぜいじゃく）」と言います。",
+    "id": 722
+  },
+  {
+    "question": "「重複」の本来の正しい読み方は？",
+    "choices": [
+      "じゅうふく",
+      "ちょうふく",
+      "じゅうぶく",
+      "ちょうぶく"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "genre": "japanese",
+    "timeLimit": 10,
+    "explanation": "本来は「ちょうふく」ですが、現在では「じゅうふく」も許容されています。",
+    "id": 723
+  },
+  {
+    "question": "対義語：「主観」の対義語は？",
+    "choices": [
+      "客観",
+      "悲観",
+      "楽観",
+      "達観"
+    ],
+    "answer": 0,
+    "difficulty": "easy",
+    "genre": "japanese",
+    "timeLimit": 8,
+    "explanation": "主観（自分の考え）の反対は客観（第三者の視点）です。",
+    "id": 724
+  },
+  {
+    "question": "四字熟語「温故知〇」空欄に入る漢字は？",
+    "choices": [
+      "心",
+      "新",
+      "真",
+      "信"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "japanese",
+    "timeLimit": 8,
+    "explanation": "「温故知新」：昔の事柄を研究し、そこから新しい知識や道理を見出すこと。",
+    "id": 725
+  },
+  {
+    "question": "慣用句「気が置けない」の正しい意味は？",
+    "choices": [
+      "油断できない",
+      "気を遣わなくてよい",
+      "信頼できない",
+      "怒りっぽい"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "genre": "japanese",
+    "timeLimit": 10,
+    "explanation": "「気が置けない」は、遠慮したり気を遣ったりする必要がない親しい間柄を意味します。",
+    "id": 726
+  },
+  {
+    "question": "「食べる」の尊敬語はどれ？",
+    "choices": [
+      "いただく",
+      "申し上げる",
+      "召し上がる",
+      "お食べする"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "japanese",
+    "timeLimit": 10,
+    "explanation": "「いただく」は謙譲語、「召し上がる」が尊敬語です。",
+    "id": 727
+  },
+  {
+    "question": "「貼付」の正しい読み方は？",
+    "choices": [
+      "てんぷ",
+      "ちょうふ",
+      "はりつけ",
+      "はっぷ"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "genre": "japanese",
+    "timeLimit": 12,
+    "explanation": "本来は「ちょうふ」と読みますが、慣用読みで「てんぷ」と読まれることも多いです。",
+    "id": 728
+  },
+  {
+    "question": "「五月雨」は何と読む？",
+    "choices": [
+      "ごがつあめ",
+      "さつきあめ",
+      "さみだれ",
+      "つゆ"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "japanese",
+    "timeLimit": 10,
+    "explanation": "「五月雨（さみだれ）」は、陰暦5月ごろに降る長雨のことです。",
+    "id": 729
+  },
+  {
+    "question": "四字熟語「画竜点〇」空欄に入る漢字は？",
+    "choices": [
+      "眼",
+      "晴",
+      "星",
+      "睛"
+    ],
+    "answer": 3,
+    "difficulty": "hard",
+    "genre": "japanese",
+    "timeLimit": 12,
+    "explanation": "「画竜点睛（がりょうてんせい）」：物事を完成させるための最後の仕上げ。「睛」はひとみの意味。",
+    "id": 730
+  },
+  {
+    "id": 761,
+    "question": "日本の初代天皇は？",
+    "choices": [
+      "神武天皇",
+      "明治天皇",
+      "昭和天皇",
+      "聖武天皇"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "神話上の初代天皇である神武天皇です。"
+  },
+  {
+    "id": 762,
+    "question": "「本能寺の変」で織田信長を討ったのは誰？",
+    "choices": [
+      "豊臣秀吉",
+      "徳川家康",
+      "明智光秀",
+      "石田三成"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "1582年、家臣の明智光秀が謀反を起こしました。"
+  },
+  {
+    "id": 763,
+    "question": "江戸幕府を開いたのは誰？",
+    "choices": [
+      "源頼朝",
+      "足利尊氏",
+      "徳川家康",
+      "豊臣秀吉"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "1603年に徳川家康が江戸に幕府を開きました。"
+  },
+  {
+    "id": 764,
+    "question": "アメリカの初代大統領は？",
+    "choices": [
+      "エイブラハム・リンカーン",
+      "ジョージ・ワシントン",
+      "トーマス・ジェファーソン",
+      "ジョン・F・ケネディ"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "ジョージ・ワシントンが初代大統領です。"
+  },
+  {
+    "id": 765,
+    "question": "「鳴くようぐいす平安京」といえば何年？",
+    "choices": [
+      "710年",
+      "794年",
+      "1192年",
+      "1600年"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "「鳴くよ（794）うぐいす平安京」です。"
+  },
+  {
+    "id": 766,
+    "question": "フランス革命で処刑されたフランス国王は？",
+    "choices": [
+      "ルイ14世",
+      "ルイ15世",
+      "ルイ16世",
+      "ナポレオン"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "ルイ16世と王妃マリー・アントワネットが処刑されました。"
+  },
+  {
+    "id": 767,
+    "question": "日本で初めての武家政権「鎌倉幕府」を開いたのは？",
+    "choices": [
+      "平清盛",
+      "源義経",
+      "源頼朝",
+      "北条時宗"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "源頼朝が鎌倉に幕府を開きました。"
+  },
+  {
+    "id": 768,
+    "question": "ペリーが黒船で来航したのは現在の何県？",
+    "choices": [
+      "東京都",
+      "神奈川県",
+      "静岡県",
+      "千葉県"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "神奈川県の浦賀沖に来航しました。"
+  },
+  {
+    "id": 769,
+    "question": "三国志に登場する「蜀」の初代皇帝は誰？",
+    "choices": [
+      "曹操",
+      "孫権",
+      "劉備",
+      "関羽"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "劉備（玄徳）が蜀漢の初代皇帝です。"
+  },
+  {
+    "id": 770,
+    "question": "エジプトのピラミッドの中で最大のものは誰のピラミッド？",
+    "choices": [
+      "カフラー王",
+      "クフ王",
+      "メンカウラー王",
+      "ツタンカーメン"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "クフ王の大ピラミッドが最大です。"
+  },
+  {
+    "id": 771,
+    "question": "大化の改新で中心となった人物は中大兄皇子と誰？",
+    "choices": [
+      "蘇我入鹿",
+      "聖徳太子",
+      "中臣鎌足",
+      "小野妹子"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "中大兄皇子と中臣鎌足（のちの藤原鎌足）です。"
+  },
+  {
+    "id": 772,
+    "question": "坂本龍馬が暗殺された事件を何という？",
+    "choices": [
+      "桜田門外の変",
+      "池田屋事件",
+      "近江屋事件",
+      "寺田屋事件"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "京都の醤油屋「近江屋」で暗殺されました。"
+  },
+  {
+    "id": 773,
+    "question": "「人民の、人民による、人民のための政治」という演説を行ったのは？",
+    "choices": [
+      "ワシントン",
+      "リンカーン",
+      "チャーチル",
+      "ルーズベルト"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "リンカーン大統領のゲティスバーグ演説です。"
+  },
+  {
+    "id": 774,
+    "question": "古代メソポタミア文明で使われていた文字は？",
+    "choices": [
+      "甲骨文字",
+      "象形文字",
+      "楔形文字",
+      "インダス文字"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "粘土板に刻まれた楔形（くさびがた）文字です。"
+  },
+  {
+    "id": 775,
+    "question": "1492年、アメリカ大陸に到達した探検家は？",
+    "choices": [
+      "マゼラン",
+      "コロンブス",
+      "バスコ・ダ・ガマ",
+      "アメリゴ・ヴェスプッチ"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "クリストファー・コロンブスが到達しました。"
+  },
+  {
+    "id": 776,
+    "question": "日本の歴史上、最も長く続いた時代は？",
+    "choices": [
+      "縄文時代",
+      "弥生時代",
+      "平安時代",
+      "江戸時代"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "縄文時代は約1万年以上続いたとされています。"
+  },
+  {
+    "id": 777,
+    "question": "戦国時代、鉄砲が日本に伝来した島は？",
+    "choices": [
+      "対馬",
+      "種子島",
+      "屋久島",
+      "淡路島"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "1543年、ポルトガル人によって種子島に伝わりました。"
+  },
+  {
+    "id": 778,
+    "question": "「大政奉還」を行い、政権を朝廷に返上した江戸幕府最後の将軍は？",
+    "choices": [
+      "徳川家康",
+      "徳川吉宗",
+      "徳川慶喜",
+      "徳川家茂"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "第15代将軍の徳川慶喜です。"
+  },
+  {
+    "id": 779,
+    "question": "クレオパトラはどこの国の女王？",
+    "choices": [
+      "ギリシャ",
+      "ローマ",
+      "エジプト",
+      "ペルシャ"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "エジプト（プトレマイオス朝）の最後の女王です。"
+  },
+  {
+    "id": 780,
+    "question": "第一次世界大戦のきっかけとなった暗殺事件が起きた都市は？",
+    "choices": [
+      "パリ",
+      "ベルリン",
+      "サラエボ",
+      "ウィーン"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "1914年のサラエボ事件です。"
+  },
+  {
+    "id": 781,
+    "question": "聖徳太子が制定した、役人の心得を示す17の条文は？",
+    "choices": [
+      "十七条の憲法",
+      "御成敗式目",
+      "武家諸法度",
+      "大宝律令"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "604年に制定された十七条の憲法です。"
+  },
+  {
+    "id": 782,
+    "question": "中国を初めて統一した秦の皇帝は？",
+    "choices": [
+      "劉邦",
+      "項羽",
+      "始皇帝",
+      "武帝"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "秦の始皇帝（政）です。"
+  },
+  {
+    "id": 783,
+    "question": "ルネサンス期に「モナ・リザ」や「最後の晩餐」を描いたのは？",
+    "choices": [
+      "ミケランジェロ",
+      "ラファエロ",
+      "レオナルド・ダ・ヴィンチ",
+      "ボッティチェリ"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "万能の天才、レオナルド・ダ・ヴィンチです。"
+  },
+  {
+    "id": 784,
+    "question": "「刀狩」や「太閤検地」を行ったのは誰？",
+    "choices": [
+      "織田信長",
+      "豊臣秀吉",
+      "徳川家康",
+      "源頼朝"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "農民から武器を没収した豊臣秀吉の政策です。"
+  },
+  {
+    "id": 785,
+    "question": "1868年から始まった、近代国家への改革を何という？",
+    "choices": [
+      "大化の改新",
+      "建武の新政",
+      "明治維新",
+      "享保の改革"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "江戸幕府が倒れ、明治政府による改革が始まりました。"
+  },
+  {
+    "id": 786,
+    "question": "インカ帝国を滅ぼしたスペインの征服者は？",
+    "choices": [
+      "コルテス",
+      "ピサロ",
+      "コロンブス",
+      "マゼラン"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "フランシスコ・ピサロが1533年に滅ぼしました。"
+  },
+  {
+    "id": 787,
+    "question": "平安京が現在の京都に置かれる直前、約10年間だけ都だった場所は？",
+    "choices": [
+      "平城京",
+      "長岡京",
+      "藤原京",
+      "大津京"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "784年に長岡京に遷都し、794年に平安京へ移りました。"
+  },
+  {
+    "id": 788,
+    "question": "マリー・アントワネットの「パンがなければ○○を食べればいいじゃない」という有名な言葉、実際には言っていないとされていますが、○○に入るお菓子は？",
+    "choices": [
+      "ケーキ",
+      "ブリオッシュ",
+      "クッキー",
+      "マカロン"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "原文の直訳では「ブリオッシュ」というパンの一種です。"
+  },
+  {
+    "id": 789,
+    "question": "世界で初めて世界一周を成し遂げたのは誰の艦隊？",
+    "choices": [
+      "コロンブス",
+      "マゼラン",
+      "キャプテン・クック",
+      "マルコ・ポーロ"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "マゼラン自身は途中で亡くなりましたが、艦隊が達成しました。"
+  },
+  {
+    "id": 790,
+    "question": "「吾輩は猫である」や紙幣の顔としても有名な夏目漱石の本名は？",
+    "choices": [
+      "夏目金之助",
+      "夏目太郎",
+      "夏目龍之介",
+      "夏目漱石（本名と同じ）"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "本名は夏目金之助（きんのすけ）です。"
+  },
+  {
+    "id": 791,
+    "question": "18 ＋ 50 ＝ ？",
+    "choices": [
+      "73",
+      "68",
+      "78",
+      "58"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "足し算の基本です。"
+  },
+  {
+    "id": 792,
+    "question": "39 ＋ 24 ＝ ？",
+    "choices": [
+      "68",
+      "63",
+      "53",
+      "73"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "足し算の基本です。"
+  },
+  {
+    "id": 793,
+    "question": "36 ＋ 18 ＝ ？",
+    "choices": [
+      "59",
+      "54",
+      "64",
+      "44"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "足し算の基本です。"
+  },
+  {
+    "id": 794,
+    "question": "33 ＋ 30 ＝ ？",
+    "choices": [
+      "53",
+      "63",
+      "68",
+      "73"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "足し算の基本です。"
+  },
+  {
+    "id": 795,
+    "question": "41 ＋ 43 ＝ ？",
+    "choices": [
+      "89",
+      "74",
+      "84",
+      "94"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "足し算の基本です。"
+  },
+  {
+    "id": 796,
+    "question": "37 － 15 ＝ ？",
+    "choices": [
+      "12",
+      "32",
+      "17",
+      "22"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "引き算の基本です。"
+  },
+  {
+    "id": 797,
+    "question": "41 － 14 ＝ ？",
+    "choices": [
+      "22",
+      "17",
+      "37",
+      "27"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "引き算の基本です。"
+  },
+  {
+    "id": 798,
+    "question": "86 － 29 ＝ ？",
+    "choices": [
+      "67",
+      "47",
+      "57",
+      "52"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "引き算の基本です。"
+  },
+  {
+    "id": 799,
+    "question": "68 － 28 ＝ ？",
+    "choices": [
+      "50",
+      "35",
+      "30",
+      "40"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "引き算の基本です。"
+  },
+  {
+    "id": 800,
+    "question": "38 － 28 ＝ ？",
+    "choices": [
+      "0",
+      "10",
+      "5",
+      "20"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "引き算の基本です。"
+  },
+  {
+    "id": 801,
+    "question": "13 × 9 ＝ ？",
+    "choices": [
+      "116",
+      "117",
+      "118",
+      "127"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "掛け算の問題です。"
+  },
+  {
+    "id": 802,
+    "question": "11 × 12 ＝ ？",
+    "choices": [
+      "131",
+      "133",
+      "142",
+      "132"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "掛け算の問題です。"
+  },
+  {
+    "id": 803,
+    "question": "12 × 10 ＝ ？",
+    "choices": [
+      "119",
+      "120",
+      "130",
+      "121"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "掛け算の問題です。"
+  },
+  {
+    "id": 804,
+    "question": "14 × 8 ＝ ？",
+    "choices": [
+      "112",
+      "113",
+      "111",
+      "122"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "掛け算の問題です。"
+  },
+  {
+    "id": 805,
+    "question": "7 × 9 ＝ ？",
+    "choices": [
+      "62",
+      "63",
+      "64",
+      "73"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "掛け算の問題です。"
+  },
+  {
+    "id": 806,
+    "question": "1 + 1 × 0 ＝ ？",
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "11"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "掛け算を先に計算するので、1 + 0 = 1 です。"
+  },
+  {
+    "id": 807,
+    "question": "半分の半分の半分はいくつ？",
+    "choices": [
+      "1/2",
+      "1/4",
+      "1/8",
+      "1/16"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "1/2 × 1/2 × 1/2 = 1/8 です。"
+  },
+  {
+    "id": 808,
+    "question": "10を半分で割って、10を足すといくつ？",
+    "choices": [
+      "15",
+      "20",
+      "30",
+      "10.5"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "「半分(0.5)で割る」は「2倍する」こと。10÷0.5+10=30。"
+  },
+  {
+    "id": 809,
+    "question": "1から10までをすべて足すといくつになる？",
+    "choices": [
+      "50",
+      "55",
+      "60",
+      "100"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "(1+10)×10÷2 = 55です。"
+  },
+  {
+    "id": 810,
+    "question": "3の3乗は？",
+    "choices": [
+      "9",
+      "12",
+      "27",
+      "81"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "3 × 3 × 3 = 27 です。"
+  },
+  {
+    "id": 811,
+    "question": "1日は何分？",
+    "choices": [
+      "1440分",
+      "3600分",
+      "86400分",
+      "720分"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "24時間 × 60分 = 1440分 です。"
+  },
+  {
+    "id": 812,
+    "question": "「0 ÷ 5」の答えは？",
+    "choices": [
+      "0",
+      "5",
+      "計算できない",
+      "1"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "0を何かで割っても0です。（5÷0は計算できません）"
+  },
+  {
+    "id": 813,
+    "question": "サイコロの目の合計は？",
+    "choices": [
+      "15",
+      "20",
+      "21",
+      "24"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "1+2+3+4+5+6 = 21です。"
+  },
+  {
+    "id": 814,
+    "question": "1キロメートルは何ミリメートル？",
+    "choices": [
+      "1,000",
+      "10,000",
+      "100,000",
+      "1,000,000"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "1km = 1000m = 100,000cm = 1,000,000mm です。"
+  },
+  {
+    "id": 815,
+    "question": "ある池のスイレンは毎日2倍に増えます。30日で池がいっぱいになるとしたら、半分になるのは何日目？",
+    "choices": [
+      "15日目",
+      "29日目",
+      "28日目",
+      "10日目"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "毎日2倍になるので、いっぱいになる前日（29日目）が半分です。"
+  },
+  {
+    "id": 816,
+    "question": "素数の中で唯一の偶数は？",
+    "choices": [
+      "0",
+      "2",
+      "4",
+      "偶数の素数はない"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "2以外の偶数はすべて2で割れるため素数ではありません。"
+  },
+  {
+    "id": 817,
+    "question": "三角形の内角の和は？",
+    "choices": [
+      "90度",
+      "180度",
+      "360度",
+      "720度"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "すべての三角形の内角の和は180度です。"
+  },
+  {
+    "id": 818,
+    "question": "時速60kmで走る車は、15分で何km進む？",
+    "choices": [
+      "10km",
+      "15km",
+      "20km",
+      "30km"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "15分は1時間(60分)の4分の1なので、60km÷4=15kmです。"
+  },
+  {
+    "id": 819,
+    "question": "「x + 5 = 12」のとき、xの値は？",
+    "choices": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "12 - 5 = 7 です。"
+  },
+  {
+    "id": 820,
+    "question": "100の平方根（√100）は？",
+    "choices": [
+      "10",
+      "20",
+      "50",
+      "10000"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "10 × 10 = 100 なので10です。"
+  },
+  {
+    "id": 851,
+    "question": "江戸時代に「生類憐れみの令」を出した将軍・徳川綱吉は何代将軍？",
+    "choices": [
+      "3代",
+      "5代",
+      "8代",
+      "15代"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "犬公方と呼ばれた5代将軍です。"
+  },
+  {
+    "id": 852,
+    "question": "キリスト教を日本に伝えた宣教師は？",
+    "choices": [
+      "ザビエル",
+      "ペリー",
+      "マルコ・ポーロ",
+      "コロンブス"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "フランシスコ・ザビエルが1549年に鹿児島に伝来しました。"
+  },
+  {
+    "id": 853,
+    "question": "豊臣秀吉が建てた、現在は大阪のシンボルとなっているお城は？",
+    "choices": [
+      "江戸城",
+      "名古屋城",
+      "大阪城",
+      "姫路城"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "大坂城（大阪城）です。"
+  },
+  {
+    "id": 854,
+    "question": "「鳴くようぐいす平安京」の「平安京」は今のどこ？",
+    "choices": [
+      "東京",
+      "京都",
+      "奈良",
+      "大阪"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "現在の京都です。"
+  },
+  {
+    "id": 855,
+    "question": "「墾田永年私財法」とは何に関する法？",
+    "choices": [
+      "税金",
+      "土地",
+      "武器",
+      "仏教"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "自分で開墾した土地を永久に私有してよいとする法律です。"
+  },
+  {
+    "id": 856,
+    "question": "鎌倉幕府を滅ぼし、「建武の新政」を行った天皇は？",
+    "choices": [
+      "後醍醐天皇",
+      "白河天皇",
+      "明治天皇",
+      "昭和天皇"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "後醍醐天皇です。"
+  },
+  {
+    "id": 857,
+    "question": "室町幕府を開いたのは誰？",
+    "choices": [
+      "源頼朝",
+      "足利尊氏",
+      "徳川家康",
+      "北条時宗"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "足利尊氏が京都の室町に幕府を開きました。"
+  },
+  {
+    "id": 858,
+    "question": "金閣寺を建てた室町幕府の3代将軍は？",
+    "choices": [
+      "足利尊氏",
+      "足利義満",
+      "足利義政",
+      "足利義昭"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "足利義満です。（銀閣寺は義政）"
+  },
+  {
+    "id": 859,
+    "question": "「関ヶ原の戦い」で勝利し、天下分け目の戦いを制したのは誰？",
+    "choices": [
+      "石田三成",
+      "徳川家康",
+      "豊臣秀頼",
+      "真田幸村"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "東軍の徳川家康が勝利しました。"
+  },
+  {
+    "id": 860,
+    "question": "黒船で来航したペリーの役職（肩書き）は？",
+    "choices": [
+      "大統領",
+      "提督",
+      "将軍",
+      "国王"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "アメリカ東インド艦隊司令長官（提督）でした。"
+  },
+  {
+    "id": 861,
+    "question": "明治維新の「廃藩置県」で、藩の代わりに置かれたのは？",
+    "choices": [
+      "県",
+      "国",
+      "州",
+      "道"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "藩を廃止して府と県を置きました。"
+  },
+  {
+    "id": 862,
+    "question": "自由民権運動の中心人物で、「板垣死すとも自由は死せず」の言葉で有名なのは？",
+    "choices": [
+      "大隈重信",
+      "伊藤博文",
+      "板垣退助",
+      "西郷隆盛"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "板垣退助です。"
+  },
+  {
+    "id": 863,
+    "question": "日清戦争の講和条約が結ばれた場所はどこ？",
+    "choices": [
+      "北京",
+      "下関",
+      "ポーツマス",
+      "サンフランシスコ"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "日本の下関で結ばれました（下関条約）。"
+  },
+  {
+    "id": 864,
+    "question": "「平家物語」の冒頭「祇園精舎の鐘の声…」に続く言葉は？",
+    "choices": [
+      "諸行無常の響きあり",
+      "沙羅双樹の花の色",
+      "盛者必衰の理をあらはす",
+      "春はあけぼの"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "「諸行無常の響きあり」です。"
+  },
+  {
+    "id": 865,
+    "question": "世界遺産「姫路城」の別名はその美しい白い姿から何城と呼ばれる？",
+    "choices": [
+      "白鳥城",
+      "白鷺城（しらさぎじょう）",
+      "雪城",
+      "白虎城"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "シラサギが羽を広げたような優美な姿から名付けられました。"
+  },
+  {
+    "id": 866,
+    "question": "古代エジプトの王の称号を何という？",
+    "choices": [
+      "皇帝",
+      "ファラオ",
+      "スルタン",
+      "ツァーリ"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "ファラオと呼ばれました。"
+  },
+  {
+    "id": 867,
+    "question": "「トロイア戦争」のきっかけとなったとされる、巨大な木馬の名前は？",
+    "choices": [
+      "パルテノンの木馬",
+      "トロイの木馬",
+      "スパルタの木馬",
+      "アキレスの木馬"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "「トロイの木馬」です。コンピュータウイルスの語源でもあります。"
+  },
+  {
+    "id": 868,
+    "question": "古代ローマ帝国の初代皇帝は？",
+    "choices": [
+      "カエサル",
+      "アウグストゥス",
+      "ネロ",
+      "トラヤヌス"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "オクタウィアヌス（アウグストゥス）です。カエサルは皇帝になりませんでした。"
+  },
+  {
+    "id": 869,
+    "question": "「百年戦争」でフランスを救った少女は？",
+    "choices": [
+      "ジャンヌ・ダルク",
+      "マリー・アントワネット",
+      "クレオパトラ",
+      "マザー・テレサ"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "オルレアンの乙女、ジャンヌ・ダルクです。"
+  },
+  {
+    "id": 870,
+    "question": "ルネサンスの中心となったイタリアの都市は？",
+    "choices": [
+      "ローマ",
+      "ヴェネツィア",
+      "ミラノ",
+      "フィレンツェ"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "メディチ家が支配したフィレンツェです。"
+  },
+  {
+    "id": 871,
+    "question": "アメリカの「独立宣言」が採択された日は？",
+    "choices": [
+      "7月4日",
+      "7月14日",
+      "12月25日",
+      "1月1日"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "1776年7月4日です（フランス革命が7月14日）。"
+  },
+  {
+    "id": 872,
+    "question": "清教徒革命で処刑されたイギリス国王は？",
+    "choices": [
+      "チャールズ1世",
+      "ルイ16世",
+      "ヘンリー8世",
+      "ジョージ3世"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "1649年に処刑されました。"
+  },
+  {
+    "id": 873,
+    "question": "産業革命が最初に起こった国は？",
+    "choices": [
+      "フランス",
+      "ドイツ",
+      "アメリカ",
+      "イギリス"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "18世紀後半にイギリスで始まりました。"
+  },
+  {
+    "id": 874,
+    "question": "ロシア革命の指導者で、ソビエト連邦の初代指導者は？",
+    "choices": [
+      "スターリン",
+      "レーニン",
+      "トロツキー",
+      "ゴルバチョフ"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "ウラジーミル・レーニンです。"
+  },
+  {
+    "id": 875,
+    "question": "第二次世界大戦で、連合国軍がフランスのノルマンディーに上陸した作戦の通称は？",
+    "choices": [
+      "Dデー",
+      "Vデー",
+      "Zデー",
+      "Xデー"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "D-Day（1944年6月6日）と呼ばれます。"
+  },
+  {
+    "id": 876,
+    "question": "冷戦の象徴であった「ベルリンの壁」が崩壊したのは西暦何年？",
+    "choices": [
+      "1979年",
+      "1989年",
+      "1991年",
+      "1999年"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "1989年11月に崩壊しました。"
+  },
+  {
+    "id": 877,
+    "question": "南アフリカ共和国で、アパルトヘイト撤廃に尽力し黒人初の特許大統領となった人物は？",
+    "choices": [
+      "キング牧師",
+      "マルコムX",
+      "ネルソン・マンデラ",
+      "ガンジー"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "ネルソン・マンデラです。"
+  },
+  {
+    "id": 878,
+    "question": "中国の歴史書「魏志倭人伝」に登場する、邪馬台国の女王は誰？",
+    "choices": [
+      "卑弥呼",
+      "推古天皇",
+      "紫式部",
+      "北条政子"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "卑弥呼（ひみこ）です。"
+  },
+  {
+    "id": 879,
+    "question": "「参勤交代」を制度化した江戸幕府の将軍は？",
+    "choices": [
+      "徳川家康",
+      "徳川秀忠",
+      "徳川家光",
+      "徳川吉宗"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "3代将軍の徳川家光です。"
+  },
+  {
+    "id": 880,
+    "question": "幕末に「新選組」の局長を務めた人物は？",
+    "choices": [
+      "土方歳三",
+      "近藤勇",
+      "沖田総司",
+      "斎藤一"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "history",
+    "timeLimit": 10,
+    "explanation": "近藤勇が局長でした。"
+  },
+  {
+    "id": 881,
+    "question": "73 ＋ 34 ＝ ？",
+    "choices": [
+      "127",
+      "97",
+      "117",
+      "107"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "少し桁の大きい足し算です。"
+  },
+  {
+    "id": 882,
+    "question": "67 ＋ 22 ＝ ？",
+    "choices": [
+      "99",
+      "109",
+      "79",
+      "89"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "少し桁の大きい足し算です。"
+  },
+  {
+    "id": 883,
+    "question": "92 ＋ 39 ＝ ？",
+    "choices": [
+      "121",
+      "141",
+      "131",
+      "151"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "少し桁の大きい足し算です。"
+  },
+  {
+    "id": 884,
+    "question": "64 ＋ 40 ＝ ？",
+    "choices": [
+      "104",
+      "114",
+      "94",
+      "124"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "少し桁の大きい足し算です。"
+  },
+  {
+    "id": 885,
+    "question": "57 ＋ 45 ＝ ？",
+    "choices": [
+      "92",
+      "102",
+      "112",
+      "122"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "少し桁の大きい足し算です。"
+  },
+  {
+    "id": 886,
+    "question": "194 － 56 ＝ ？",
+    "choices": [
+      "138",
+      "128",
+      "148",
+      "238"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "百の位の引き算です。"
+  },
+  {
+    "id": 887,
+    "question": "144 － 33 ＝ ？",
+    "choices": [
+      "211",
+      "121",
+      "101",
+      "111"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "百の位の引き算です。"
+  },
+  {
+    "id": 888,
+    "question": "120 － 39 ＝ ？",
+    "choices": [
+      "181",
+      "81",
+      "71",
+      "91"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "百の位の引き算です。"
+  },
+  {
+    "id": 889,
+    "question": "121 － 30 ＝ ？",
+    "choices": [
+      "191",
+      "101",
+      "91",
+      "81"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "百の位の引き算です。"
+  },
+  {
+    "id": 890,
+    "question": "189 － 38 ＝ ？",
+    "choices": [
+      "151",
+      "141",
+      "161",
+      "251"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "百の位の引き算です。"
+  },
+  {
+    "id": 891,
+    "question": "14 × 8 ＝ ？",
+    "choices": [
+      "113",
+      "122",
+      "111",
+      "112"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "少し複雑な掛け算です。"
+  },
+  {
+    "id": 892,
+    "question": "12 × 8 ＝ ？",
+    "choices": [
+      "95",
+      "97",
+      "106",
+      "96"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "少し複雑な掛け算です。"
+  },
+  {
+    "id": 893,
+    "question": "11 × 4 ＝ ？",
+    "choices": [
+      "45",
+      "54",
+      "44",
+      "43"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "少し複雑な掛け算です。"
+  },
+  {
+    "id": 894,
+    "question": "12 × 5 ＝ ？",
+    "choices": [
+      "59",
+      "60",
+      "61",
+      "70"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "少し複雑な掛け算です。"
+  },
+  {
+    "id": 895,
+    "question": "14 × 9 ＝ ？",
+    "choices": [
+      "125",
+      "127",
+      "126",
+      "136"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "少し複雑な掛け算です。"
+  },
+  {
+    "id": 896,
+    "question": "27 ÷ 3 ＝ ？",
+    "choices": [
+      "11",
+      "9",
+      "8",
+      "10"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "割り算の問題です。"
+  },
+  {
+    "id": 897,
+    "question": "21 ÷ 3 ＝ ？",
+    "choices": [
+      "8",
+      "7",
+      "6",
+      "9"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "割り算の問題です。"
+  },
+  {
+    "id": 898,
+    "question": "48 ÷ 8 ＝ ？",
+    "choices": [
+      "5",
+      "7",
+      "6",
+      "8"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "割り算の問題です。"
+  },
+  {
+    "id": 899,
+    "question": "28 ÷ 4 ＝ ？",
+    "choices": [
+      "8",
+      "9",
+      "7",
+      "6"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "割り算の問題です。"
+  },
+  {
+    "id": 900,
+    "question": "72 ÷ 6 ＝ ？",
+    "choices": [
+      "14",
+      "12",
+      "11",
+      "13"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "割り算の問題です。"
+  },
+  {
+    "id": 901,
+    "question": "2 + 2 × 2 = ?",
+    "choices": [
+      "8",
+      "6",
+      "4",
+      "16"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "掛け算を先にするので 2+4=6 です。"
+  },
+  {
+    "id": 902,
+    "question": "時速120kmの車は、1分間に何km進む？",
+    "choices": [
+      "1km",
+      "2km",
+      "1.2km",
+      "12km"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "120km ÷ 60分 = 2km/分 です。"
+  },
+  {
+    "id": 903,
+    "question": "1から100までに「9」という数字はいくつある？",
+    "choices": [
+      "10",
+      "11",
+      "19",
+      "20"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "9,19..99の1の位で10個。90..99の10の位で10個。合計20個です。"
+  },
+  {
+    "id": 904,
+    "question": "直角三角形の直角は何度？",
+    "choices": [
+      "45度",
+      "90度",
+      "180度",
+      "360度"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "直角は90度です。"
+  },
+  {
+    "id": 905,
+    "question": "円の面積を求める公式は「半径 × 半径 × ？」",
+    "choices": [
+      "直径",
+      "3.14（円周率）",
+      "2",
+      "高さ"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "半径×半径×円周率です。"
+  },
+  {
+    "id": 906,
+    "question": "10の3乗は？",
+    "choices": [
+      "30",
+      "100",
+      "1000",
+      "10000"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "10 × 10 × 10 = 1000 です。"
+  },
+  {
+    "id": 907,
+    "question": "ある数字に0を掛けるとどうなる？",
+    "choices": [
+      "その数字のまま",
+      "0になる",
+      "1になる",
+      "計算できない"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "どんな数に0を掛けても0になります。"
+  },
+  {
+    "id": 908,
+    "question": "1ダースは12個。では1グロスは何ダース？",
+    "choices": [
+      "10ダース",
+      "12ダース",
+      "100ダース",
+      "144ダース"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "1グロスは12ダース（144個）です。"
+  },
+  {
+    "id": 909,
+    "question": "サイコロの裏表の目を足すといくつになる？",
+    "choices": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "一般的なサイコロは対面の合計が必ず7になります。"
+  },
+  {
+    "id": 910,
+    "question": "100円持って70円の買い物をしました。おつりはいくら？",
+    "choices": [
+      "30円",
+      "0円",
+      "70円",
+      "おつりはない"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "math",
+    "timeLimit": 15,
+    "explanation": "シンプルに100-70=30円です。引っかけに見えて実はそのまま計算するだけの問題です。"
+  },
+  {
+    "id": 4000,
+    "question": "『新世紀エヴァンゲリオン』で、碇シンジが搭乗するエヴァンゲリオンは何号機？",
+    "choices": [
+      "初号機",
+      "零号機",
+      "参号機",
+      "弐号機"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「初号機」です。"
+  },
+  {
+    "id": 4001,
+    "question": "『ONE PIECE』で、ルフィが食べた悪魔の実の名前は？",
+    "choices": [
+      "バラバラの実",
+      "ゴムゴムの実",
+      "メラメラの実",
+      "グラグラの実"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「ゴムゴムの実」です。"
+  },
+  {
+    "id": 4002,
+    "question": "『名探偵コナン』で、コナンが使っている時計型麻酔銃の発明者は誰？",
+    "choices": [
+      "毛利小五郎",
+      "灰原哀",
+      "工藤優作",
+      "阿笠博士"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「阿笠博士」です。"
+  },
+  {
+    "id": 4003,
+    "question": "『ドラゴンボール』で、亀仙人が住んでいる家の名前は？",
+    "choices": [
+      "カプセルコーポレーション",
+      "天下一武道会会場",
+      "カメハウス",
+      "神様の神殿"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「カメハウス」です。"
+  },
+  {
+    "id": 4004,
+    "question": "『呪術廻戦』で、五条悟の領域展開の名前は？",
+    "choices": [
+      "伏魔御廚子",
+      "自閉円頓裹",
+      "無量空処",
+      "蓋棺鉄囲山"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「無量空処」です。"
+  },
+  {
+    "id": 4005,
+    "question": "『進撃の巨人』で、超大型巨人の正体だった人物は誰？",
+    "choices": [
+      "ベルトルト",
+      "ジーク",
+      "アニ",
+      "ライナー"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「ベルトルト」です。"
+  },
+  {
+    "id": 4006,
+    "question": "『鬼滅の刃』で、炭治郎の妹・禰豆子がくわえている竹筒を作った人物は誰？",
+    "choices": [
+      "珠世",
+      "冨岡義勇",
+      "愈史郎",
+      "鱗滝左近次"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「冨岡義勇」です。"
+  },
+  {
+    "id": 4007,
+    "question": "『僕のヒーローアカデミア』で、主人公・緑谷出久のヒーロー名は何？",
+    "choices": [
+      "ダイナマイト",
+      "オールマイト",
+      "ショート",
+      "デク"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「デク」です。"
+  },
+  {
+    "id": 4008,
+    "question": "『NARUTO』で、ナルトの父親である四代目火影の名前は？",
+    "choices": [
+      "波風ミナト",
+      "はたけカカシ",
+      "猿飛ヒルゼン",
+      "自来也"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「波風ミナト」です。"
+  },
+  {
+    "id": 4009,
+    "question": "『HUNTER×HUNTER』で、ゴンが使っている武器は何？",
+    "choices": [
+      "釣竿",
+      "ヨーヨー",
+      "剣",
+      "弓矢"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「釣竿」です。"
+  },
+  {
+    "id": 4010,
+    "question": "『機動戦士ガンダム』で、シャア・アズナブルの異名は何？",
+    "choices": [
+      "赤い彗星",
+      "黒い三連星",
+      "青い巨星",
+      "白き流星"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「赤い彗星」です。"
+  },
+  {
+    "id": 4011,
+    "question": "『ソードアート・オンライン』の主人公キリトが使う二刀流のスキル名は？",
+    "choices": [
+      "スターバースト・ストリーム",
+      "ソニック・リープ",
+      "マザーズ・ロザリオ",
+      "ホリゾンタル・スクエア"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「スターバースト・ストリーム」です。"
+  },
+  {
+    "id": 4012,
+    "question": "『魔法少女まどか☆マギカ』で、まどかたちに契約を迫る謎の生物は？",
+    "choices": [
+      "モコナ",
+      "ケロちゃん",
+      "キュゥべえ",
+      "プーアル"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「キュゥべえ」です。"
+  },
+  {
+    "id": 4013,
+    "question": "『銀魂』の主人公・坂田銀時が営んでいる万事屋のメンバーは、銀時、新八とあと一人は誰？",
+    "choices": [
+      "神楽",
+      "お妙",
+      "月詠",
+      "さっちゃん"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「神楽」です。"
+  },
+  {
+    "id": 4014,
+    "question": "『ジョジョの奇妙な冒険』第3部で、空条承太郎のスタンドの名前は？",
+    "choices": [
+      "スタープラチナ",
+      "マジシャンズレッド",
+      "ザ・ワールド",
+      "クレイジー・ダイヤモンド"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「スタープラチナ」です。"
+  },
+  {
+    "id": 4015,
+    "question": "『涼宮ハルヒの憂鬱』で、ハルヒが結成したSOS団の「SOS」は何の略？",
+    "choices": [
+      "すばらしい思い出を作る涼宮ハルヒの団",
+      "世界を大いに盛り上げるための涼宮ハルヒの団",
+      "すごく面白い涼宮ハルヒの団",
+      "世界を救うための涼宮ハルヒの団"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「世界を大いに盛り上げるための涼宮ハルヒの団」です。"
+  },
+  {
+    "id": 4016,
+    "question": "『とある魔術の禁書目録』の主人公・上条当麻の右手に宿る能力は？",
+    "choices": [
+      "一方通行（アクセラレータ）",
+      "幻想殺し（イマジンブレイカー）",
+      "超電磁砲（レールガン）",
+      "未元物質（ダークマター）"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「幻想殺し（イマジンブレイカー）」です。"
+  },
+  {
+    "id": 4017,
+    "question": "『五等分の花嫁』で、五つ子の長女の名前は？",
+    "choices": [
+      "三玖",
+      "二乃",
+      "一花",
+      "四葉"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「一花」です。"
+  },
+  {
+    "id": 4018,
+    "question": "『チェンソーマン』の主人公・デンジが飼っていた悪魔の名前は？",
+    "choices": [
+      "ニャーコ",
+      "キツネ",
+      "パワー",
+      "ポチタ"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「ポチタ」です。"
+  },
+  {
+    "id": 4019,
+    "question": "『SPY×FAMILY』で、アーニャの超能力は何？",
+    "choices": [
+      "未来が見える",
+      "心が読める",
+      "透明になれる",
+      "瞬間移動"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「心が読める」です。"
+  },
+  {
+    "id": 4020,
+    "question": "『東京リベンジャーズ』の主人公・花垣武道のタイムリープのトリガーとなる人物は？",
+    "choices": [
+      "橘直人",
+      "佐野万次郎",
+      "龍宮寺堅",
+      "松野千冬"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「橘直人」です。"
+  },
+  {
+    "id": 4021,
+    "question": "『ハイキュー!!』の主人公・日向翔陽のポジションは？",
+    "choices": [
+      "セッター",
+      "ミドルブロッカー",
+      "ウイングスパイカー",
+      "リベロ"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「ミドルブロッカー」です。"
+  },
+  {
+    "id": 4022,
+    "question": "『黒子のバスケ』で、主人公・黒子テツヤの特技は何？",
+    "choices": [
+      "エンペラーアイ",
+      "パーフェクトコピー",
+      "メテオジャム",
+      "視線誘導（ミスディレクション）"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「視線誘導（ミスディレクション）」です。"
+  },
+  {
+    "id": 4023,
+    "question": "『BLEACH』の主人公・黒崎一護の斬魄刀の名前は？",
+    "choices": [
+      "斬月",
+      "氷輪丸",
+      "千本桜",
+      "鏡花水月"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「斬月」です。"
+  },
+  {
+    "id": 4024,
+    "question": "『るろうに剣心』の主人公・緋村剣心の流派は？",
+    "choices": [
+      "天然理心流",
+      "二階堂平法",
+      "神谷活心流",
+      "飛天御剣流"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「飛天御剣流」です。"
+  },
+  {
+    "id": 4025,
+    "question": "『鋼の錬金術師』の主人公エドワード・エルリックのふたつ名は何の錬金術師？",
+    "choices": [
+      "紅蓮",
+      "鋼",
+      "豪腕",
+      "焔"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「鋼」です。"
+  },
+  {
+    "id": 4026,
+    "question": "『コードギアス 反逆のルルーシュ』で、ルルーシュがギアスを与えられた相手は誰？",
+    "choices": [
+      "V.V.（ブイツー）",
+      "C.C.（シーツー）",
+      "ナナリー",
+      "スザク"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「C.C.（シーツー）」です。"
+  },
+  {
+    "id": 4027,
+    "question": "『けいおん！』で、平沢唯が担当している楽器は何？",
+    "choices": [
+      "ギター",
+      "ドラム",
+      "ベース",
+      "キーボード"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「ギター」です。"
+  },
+  {
+    "id": 4028,
+    "question": "『Re:ゼロから始める異世界生活』で、主人公スバルが持つ能力は？",
+    "choices": [
+      "強欲",
+      "怠惰",
+      "見えざる手",
+      "死に戻り"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「死に戻り」です。"
+  },
+  {
+    "id": 4029,
+    "question": "『ソードアート・オンライン』の舞台となる浮遊城の名前は？",
+    "choices": [
+      "アインクラッド",
+      "アルヴヘイム",
+      "ガンゲイル",
+      "アンダーワールド"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「アインクラッド」です。"
+  },
+  {
+    "id": 4030,
+    "question": "『ラブライブ！』で、音ノ木坂学院を救うために結成されたスクールアイドルのグループ名は？",
+    "choices": [
+      "虹ヶ咲学園スクールアイドル同好会",
+      "μ's（ミューズ）",
+      "Aqours（アクア）",
+      "Liella!"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「μ's（ミューズ）」です。"
+  },
+  {
+    "id": 4031,
+    "question": "『Dr.STONE』で、全人類が石化した後、最初に目覚めた主人公の名前は？",
+    "choices": [
+      "獅子王司",
+      "クロム",
+      "大木大樹",
+      "石神千空"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「石神千空」です。"
+  },
+  {
+    "id": 4032,
+    "question": "『ウマ娘 プリティーダービー』で、トレセン学園の生徒会長を務めるウマ娘は誰？",
+    "choices": [
+      "サイレンススズカ",
+      "シンボリルドルフ",
+      "トウカイテイオー",
+      "スペシャルウィーク"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「シンボリルドルフ」です。"
+  },
+  {
+    "id": 4033,
+    "question": "『葬送のフリーレン』の主人公フリーレンの種族は何？",
+    "choices": [
+      "人間",
+      "魔族",
+      "エルフ",
+      "ドワーフ"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「エルフ」です。"
+  },
+  {
+    "id": 4034,
+    "question": "『推しの子』で、伝説のアイドル「アイ」が所属していたグループ名は？",
+    "choices": [
+      "B小町",
+      "A小町",
+      "D小町",
+      "C小町"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「B小町」です。"
+  },
+  {
+    "id": 4035,
+    "question": "『転生したらスライムだった件』の主人公リムルのスライムとしての最初の名前は？",
+    "choices": [
+      "ミリム",
+      "シズ",
+      "ヴェルドラ",
+      "リムル・テンペスト"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「リムル・テンペスト」です。"
+  },
+  {
+    "id": 4036,
+    "question": "『PSYCHO-PASS』で、人間の心理状態や性格的傾向を数値化するシステムのことを何という？",
+    "choices": [
+      "パノプティコン",
+      "ドミネーター",
+      "マキシマ",
+      "シビュラシステム"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「シビュラシステム」です。"
+  },
+  {
+    "id": 4037,
+    "question": "『幼女戦記』の主人公ターニャ・デグレチャフの前世の職業は？",
+    "choices": [
+      "イギリスの貴族",
+      "日本のサラリーマン",
+      "アメリカの軍人",
+      "ドイツの科学者"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「日本のサラリーマン」です。"
+  },
+  {
+    "id": 4038,
+    "question": "『K-ON!』の放課後ティータイムのメンバーで、唯一の後輩は誰？",
+    "choices": [
+      "秋山澪",
+      "田井中律",
+      "中野梓",
+      "平沢唯"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「中野梓」です。"
+  },
+  {
+    "id": 4039,
+    "question": "『カードキャプターさくら』で、さくらが封印を解いてしまったカードの名前は？",
+    "choices": [
+      "マジックカード",
+      "さくらカード",
+      "クロウカード",
+      "クリアカード"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "anime",
+    "timeLimit": 10,
+    "explanation": "正解は「クロウカード」です。"
+  },
+  {
+    "id": 5000,
+    "question": "『スーパーマリオブラザーズ』で、キノコを取るとマリオはどうなる？",
+    "choices": [
+      "大きくなる",
+      "無敵になる",
+      "空を飛べるようになる",
+      "火の玉を出せるようになる"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「大きくなる」です。"
+  },
+  {
+    "id": 5001,
+    "question": "『ゼルダの伝説』シリーズで、リンクが助け出すお姫様の名前は？",
+    "choices": [
+      "ロゼッタ",
+      "デイジー",
+      "ピーチ",
+      "ゼルダ"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「ゼルダ」です。"
+  },
+  {
+    "id": 5002,
+    "question": "『ポケットモンスター 赤・緑』で、最初に選べる3匹はフシギダネ、ヒトカゲと何？",
+    "choices": [
+      "イーブイ",
+      "コダック",
+      "ピカチュウ",
+      "ゼニガメ"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「ゼニガメ」です。"
+  },
+  {
+    "id": 5003,
+    "question": "『ドラゴンクエスト』で、一番最初に戦うことが多いスライムの色は何色？",
+    "choices": [
+      "青色",
+      "緑色",
+      "赤色",
+      "黄色"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「青色」です。"
+  },
+  {
+    "id": 5004,
+    "question": "『ファイナルファンタジーVII』の主人公の名前は？",
+    "choices": [
+      "スコール",
+      "ジタン",
+      "ティーダ",
+      "クラウド"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「クラウド」です。"
+  },
+  {
+    "id": 5005,
+    "question": "『星のカービィ』シリーズの舞台となる星の名前は？",
+    "choices": [
+      "ドリームランド",
+      "ハルカゼ",
+      "ポップスター",
+      "プププランド"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「ポップスター」です。"
+  },
+  {
+    "id": 5006,
+    "question": "『大乱闘スマッシュブラザーズ』シリーズで、ステージ外に落ちることを何という？",
+    "choices": [
+      "アウト",
+      "デッド",
+      "ミス（バースト）",
+      "フォール"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「ミス（バースト）」です。"
+  },
+  {
+    "id": 5007,
+    "question": "『スプラトゥーン』シリーズの舞台となる、イカやタコたちが住む世界を何という？",
+    "choices": [
+      "キノコ王国",
+      "プププランド",
+      "バンカラ街（ハイカラシティなど）",
+      "ハイラル"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「バンカラ街（ハイカラシティなど）」です。"
+  },
+  {
+    "id": 5008,
+    "question": "『どうぶつの森』シリーズで、島の案内所のスタッフをしている犬のキャラクターは？",
+    "choices": [
+      "しずえ",
+      "みしらぬネコ",
+      "とたけけ",
+      "たぬきち"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「しずえ」です。"
+  },
+  {
+    "id": 5009,
+    "question": "『モンスターハンター』シリーズで、肉を上手に焼けた時に流れるボイスは？",
+    "choices": [
+      "こんがり焼けました！",
+      "完璧に焼けました！",
+      "美味しく焼けました！",
+      "上手に焼けました！"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「上手に焼けました！」です。"
+  },
+  {
+    "id": 5010,
+    "question": "『Minecraft』で、木を切ったり土を掘ったりして作れる最初の道具は主に何から作る？",
+    "choices": [
+      "ダイヤモンド",
+      "木材",
+      "鉄",
+      "石"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「木材」です。"
+  },
+  {
+    "id": 5011,
+    "question": "『テトリス』で、一度に4ライン消すことを何という？",
+    "choices": [
+      "スマッシュ",
+      "テトリス",
+      "パーフェクト",
+      "全消し"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「テトリス」です。"
+  },
+  {
+    "id": 5012,
+    "question": "『ぷよぷよ』で、同じ色のぷよをいくつ繋げると消える？",
+    "choices": [
+      "4つ",
+      "3つ",
+      "5つ",
+      "6つ"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「4つ」です。"
+  },
+  {
+    "id": 5013,
+    "question": "『ストリートファイター』シリーズの主人公・リュウの必殺技で、気を放つ技は？",
+    "choices": [
+      "昇龍拳",
+      "真空波動拳",
+      "波動拳",
+      "竜巻旋風脚"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「波動拳」です。"
+  },
+  {
+    "id": 5014,
+    "question": "『バイオハザード』シリーズの第1作目の舞台となった洋館はどこにある？",
+    "choices": [
+      "ラクーンシティ",
+      "アークレイ山地",
+      "アンブレラ研究所",
+      "アフリカ"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「アークレイ山地」です。"
+  },
+  {
+    "id": 5015,
+    "question": "『ペルソナ5』の主人公の怪盗団の名前は？",
+    "choices": [
+      "正義の怪盗団",
+      "心の怪盗団",
+      "幻影旅団",
+      "夜の怪盗団"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「心の怪盗団」です。"
+  },
+  {
+    "id": 5016,
+    "question": "『ニーア オートマタ』の主人公である女性型アンドロイドの名前は？",
+    "choices": [
+      "2B",
+      "9S",
+      "エミール",
+      "A2"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「2B」です。"
+  },
+  {
+    "id": 5017,
+    "question": "『原神』の最初の舞台となる、風を司る国の名前は？",
+    "choices": [
+      "稲妻",
+      "スメール",
+      "璃月",
+      "モンド"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「モンド」です。"
+  },
+  {
+    "id": 5018,
+    "question": "『Apex Legends』で、1部隊の最大人数は何人？",
+    "choices": [
+      "4人",
+      "5人",
+      "2人",
+      "3人"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「3人」です。"
+  },
+  {
+    "id": 5019,
+    "question": "『フォートナイト』で、最後の1人（1チーム）になるまで戦い抜いて勝利することを何という？",
+    "choices": [
+      "ビクトリーロイヤル",
+      "ドン勝",
+      "チャンピオン",
+      "ウィナー"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「ビクトリーロイヤル」です。"
+  },
+  {
+    "id": 5020,
+    "question": "『リーグ・オブ・レジェンド（LoL）』の対戦モードで、通常1チームは何人？",
+    "choices": [
+      "3人",
+      "4人",
+      "6人",
+      "5人"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「5人」です。"
+  },
+  {
+    "id": 5021,
+    "question": "『VALORANT』で、爆弾にあたるオブジェクトの名前は？",
+    "choices": [
+      "デトネーター",
+      "スパイク",
+      "ボム",
+      "C4"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「スパイク」です。"
+  },
+  {
+    "id": 5022,
+    "question": "『オーバーウォッチ2』の役割で、タンク、ダメージともう一つのロールは何？",
+    "choices": [
+      "オフェンス",
+      "ディフェンス",
+      "ヒーラー",
+      "サポート"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「サポート」です。"
+  },
+  {
+    "id": 5023,
+    "question": "『桃太郎電鉄』で、取り憑かれると勝手にお金を捨てるなど悪事をするキャラクターは？",
+    "choices": [
+      "キングボンビー",
+      "ボンビー",
+      "スリの銀次",
+      "ハリケーンボンビー"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「ボンビー」です。"
+  },
+  {
+    "id": 5024,
+    "question": "『逆転裁判』の主人公・成歩堂龍一の職業は？",
+    "choices": [
+      "刑事",
+      "裁判官",
+      "検事",
+      "弁護士"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「弁護士」です。"
+  },
+  {
+    "id": 5025,
+    "question": "『ダンガンロンパ』の舞台となる、超高校級の生徒たちが集まる学園の名前は？",
+    "choices": [
+      "未来機関学園",
+      "絶望ヶ峰学園",
+      "希望ヶ峰学園",
+      "才能学園"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「希望ヶ峰学園」です。"
+  },
+  {
+    "id": 5026,
+    "question": "『太鼓の達人』で、太鼓の「ふち」を叩く音符の色は何色？",
+    "choices": [
+      "緑",
+      "赤",
+      "水色（青）",
+      "黄色"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「水色（青）」です。"
+  },
+  {
+    "id": 5027,
+    "question": "『グランツーリスモ』シリーズは、何のシミュレーターゲーム？",
+    "choices": [
+      "ドライビング（車）",
+      "トレイン（電車）",
+      "ボート（船）",
+      "フライト（飛行機）"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「ドライビング（車）」です。"
+  },
+  {
+    "id": 5028,
+    "question": "『メタルギアソリッド』の主人公が、敵に見つからずに潜入するプレイスタイルを何という？",
+    "choices": [
+      "アサルト",
+      "ステルス",
+      "スナイプ",
+      "ランボー"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「ステルス」です。"
+  },
+  {
+    "id": 5029,
+    "question": "『キングダム ハーツ』シリーズの主人公ソラが持つ、鍵型の武器の名前は？",
+    "choices": [
+      "キーブレード",
+      "マスターソード",
+      "ガンブレード",
+      "バスターソード"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「キーブレード」です。"
+  },
+  {
+    "id": 5030,
+    "question": "『ファイアーエムブレム』シリーズは、主にどのようなジャンルのゲーム？",
+    "choices": [
+      "格闘ゲーム",
+      "パズルゲーム",
+      "アクションRPG",
+      "シミュレーションRPG"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「シミュレーションRPG」です。"
+  },
+  {
+    "id": 5031,
+    "question": "『龍が如く』シリーズの初代主人公・桐生一馬の異名は何？",
+    "choices": [
+      "眠りの小五郎",
+      "新宿の狼",
+      "堂島の龍",
+      "嶋野の狂犬"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「堂島の龍」です。"
+  },
+  {
+    "id": 5032,
+    "question": "『テイルズ オブ』シリーズの第1作目は『テイルズ オブ 何』？",
+    "choices": [
+      "デスティニー",
+      "シンフォニア",
+      "ファンタジア",
+      "エターニア"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「ファンタジア」です。"
+  },
+  {
+    "id": 5033,
+    "question": "『MOTHER2』の主人公の男の子の名前は？",
+    "choices": [
+      "ネス",
+      "ニンテン",
+      "リュカ",
+      "ポーキー"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「ネス」です。"
+  },
+  {
+    "id": 5034,
+    "question": "『クロノ・トリガー』で、主人公クロノたちが時を超えるために使う乗り物は？",
+    "choices": [
+      "デロリアン",
+      "タイムマシン",
+      "エポック",
+      "シルバード"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「シルバード」です。"
+  },
+  {
+    "id": 5035,
+    "question": "『星のカービィ』の悪役（ライバル）としてよく登場する、ハンマーを持ったペンギンのような大王は？",
+    "choices": [
+      "デデデ大王",
+      "ワドルディ",
+      "クラッコ",
+      "メタナイト"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「デデデ大王」です。"
+  },
+  {
+    "id": 5036,
+    "question": "『Among Us』で、村人陣営の中に紛れ込んでいる裏切り者を何という？",
+    "choices": [
+      "クルーメイト",
+      "ウルフ",
+      "インポスター",
+      "スパイ"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「インポスター」です。"
+  },
+  {
+    "id": 5037,
+    "question": "『UNDERTALE』で、誰も死ななくていいRPGルートを一般に何と呼ぶ？",
+    "choices": [
+      "Pルート（Pacifist）",
+      "Nルート（Neutral）",
+      "Gルート（Genocide）",
+      "Tルート（True）"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「Pルート（Pacifist）」です。"
+  },
+  {
+    "id": 5038,
+    "question": "『SEKIRO: SHADOWS DIE TWICE』の主人公が持つ、義手の名前は？",
+    "choices": [
+      "狼の腕",
+      "からくり義手",
+      "鋼の義手",
+      "忍義手"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「忍義手」です。"
+  },
+  {
+    "id": 5039,
+    "question": "『Ghost of Tsushima』の主人公・境井仁が戦うのは何軍？",
+    "choices": [
+      "元寇（モンゴル軍）",
+      "豊臣軍",
+      "徳川軍",
+      "織田軍"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "game",
+    "timeLimit": 10,
+    "explanation": "正解は「元寇（モンゴル軍）」です。"
+  },
+  {
+    "id": 6000,
+    "question": "日本の都道府県で最も面積が小さいのは？",
+    "choices": [
+      "大阪府",
+      "東京都",
+      "沖縄県",
+      "香川県"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「香川県」です。"
+  },
+  {
+    "id": 6001,
+    "question": "世界で最も面積が広い国は？",
+    "choices": [
+      "カナダ",
+      "中国",
+      "ロシア",
+      "アメリカ"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「ロシア」です。"
+  },
+  {
+    "id": 6002,
+    "question": "世界で最も長い川は？",
+    "choices": [
+      "長江",
+      "ミシシッピ川",
+      "ナイル川",
+      "アマゾン川"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「ナイル川」です。"
+  },
+  {
+    "id": 6003,
+    "question": "世界で最も高い山、エベレストがある山脈は？",
+    "choices": [
+      "ロッキー山脈",
+      "アンデス山脈",
+      "ヒマラヤ山脈",
+      "アルプス山脈"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「ヒマラヤ山脈」です。"
+  },
+  {
+    "id": 6004,
+    "question": "アメリカ合衆国の州の数は？",
+    "choices": [
+      "51",
+      "50",
+      "52",
+      "48"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「50」です。"
+  },
+  {
+    "id": 6005,
+    "question": "日本の4つの主要な島のうち、最も面積が広いのは？",
+    "choices": [
+      "九州",
+      "四国",
+      "本州",
+      "北海道"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「本州」です。"
+  },
+  {
+    "id": 6006,
+    "question": "世界最大の砂漠は？（南極・北極を除く）",
+    "choices": [
+      "ゴビ砂漠",
+      "サハラ砂漠",
+      "アラビア砂漠",
+      "カラハリ砂漠"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「サハラ砂漠」です。"
+  },
+  {
+    "id": 6007,
+    "question": "ヨーロッパとアジアの境界にあるとされる山脈は？",
+    "choices": [
+      "ウラル山脈",
+      "ピレネー山脈",
+      "アルプス山脈",
+      "カフカス山脈"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「ウラル山脈」です。"
+  },
+  {
+    "id": 6008,
+    "question": "オーストラリア大陸に次いで、面積が小さい大陸は？",
+    "choices": [
+      "南極大陸",
+      "南アメリカ大陸",
+      "ヨーロッパ大陸",
+      "北アメリカ大陸"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「ヨーロッパ大陸」です。"
+  },
+  {
+    "id": 6009,
+    "question": "世界で最も人口密度が高い国（都市国家）は？",
+    "choices": [
+      "マルタ",
+      "バチカン",
+      "シンガポール",
+      "モナコ"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「モナコ」です。"
+  },
+  {
+    "id": 6010,
+    "question": "日本で最も高い山は富士山ですが、2番目に高い山は？",
+    "choices": [
+      "奥穂高岳",
+      "間ノ岳",
+      "北岳",
+      "槍ヶ岳"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「北岳」です。"
+  },
+  {
+    "id": 6011,
+    "question": "赤道が通っていない大陸はどれ？",
+    "choices": [
+      "南アメリカ大陸",
+      "アフリカ大陸",
+      "アジア大陸",
+      "ヨーロッパ大陸"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「ヨーロッパ大陸」です。"
+  },
+  {
+    "id": 6012,
+    "question": "世界最大の湖であるカスピ海は、淡水湖？それとも塩湖？",
+    "choices": [
+      "淡水湖",
+      "塩湖",
+      "半淡半鹹湖",
+      "どちらでもない"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「塩湖」です。"
+  },
+  {
+    "id": 6013,
+    "question": "日本で最も深い湖は？",
+    "choices": [
+      "支笏湖",
+      "琵琶湖",
+      "田沢湖",
+      "摩周湖"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「田沢湖」です。"
+  },
+  {
+    "id": 6014,
+    "question": "世界で最も面積が小さい国はバチカンですが、2番目に小さい国は？",
+    "choices": [
+      "モナコ",
+      "ナウル",
+      "サンマリノ",
+      "ツバル"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「モナコ」です。"
+  },
+  {
+    "id": 6015,
+    "question": "アフリカ大陸の最南端にある国は？",
+    "choices": [
+      "南アフリカ共和国",
+      "モロッコ",
+      "エジプト",
+      "ケニア"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「南アフリカ共和国」です。"
+  },
+  {
+    "id": 6016,
+    "question": "カナダの首都はどこ？",
+    "choices": [
+      "バンクーバー",
+      "モントリオール",
+      "オタワ",
+      "トロント"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「オタワ」です。"
+  },
+  {
+    "id": 6017,
+    "question": "ブラジルの公用語は何語？",
+    "choices": [
+      "英語",
+      "フランス語",
+      "スペイン語",
+      "ポルトガル語"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「ポルトガル語」です。"
+  },
+  {
+    "id": 6018,
+    "question": "世界遺産の「マチュピチュ」がある国はどこ？",
+    "choices": [
+      "アルゼンチン",
+      "ペルー",
+      "チリ",
+      "メキシコ"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「ペルー」です。"
+  },
+  {
+    "id": 6019,
+    "question": "「自由の女神像」があるアメリカの都市はどこ？",
+    "choices": [
+      "シカゴ",
+      "ロサンゼルス",
+      "ニューヨーク",
+      "ワシントンD.C."
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「ニューヨーク」です。"
+  },
+  {
+    "id": 6020,
+    "question": "オーストラリアの首都はどこ？",
+    "choices": [
+      "ブリスベン",
+      "キャンベラ",
+      "シドニー",
+      "メルボルン"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「キャンベラ」です。"
+  },
+  {
+    "id": 6021,
+    "question": "日本の最北端にある島は？",
+    "choices": [
+      "色丹島",
+      "択捉島",
+      "国後島",
+      "歯舞群島"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「択捉島」です。"
+  },
+  {
+    "id": 6022,
+    "question": "世界で最も島が多い国はどこ？",
+    "choices": [
+      "インドネシア",
+      "日本",
+      "フィリピン",
+      "スウェーデン"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「スウェーデン」です。"
+  },
+  {
+    "id": 6023,
+    "question": "ユーラシア大陸の東端にある半島は？",
+    "choices": [
+      "朝鮮半島",
+      "チュクチ半島",
+      "マレー半島",
+      "カムチャツカ半島"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「チュクチ半島」です。"
+  },
+  {
+    "id": 6024,
+    "question": "アフリカ大陸で最も人口が多い国は？",
+    "choices": [
+      "エジプト",
+      "ナイジェリア",
+      "南アフリカ",
+      "エチオピア"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「ナイジェリア」です。"
+  },
+  {
+    "id": 6025,
+    "question": "世界で最も深い海溝である「マリアナ海溝」があるのは何洋？",
+    "choices": [
+      "北極海",
+      "大西洋",
+      "太平洋",
+      "インド洋"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「太平洋」です。"
+  },
+  {
+    "id": 6026,
+    "question": "「エッフェル塔」があるフランスの首都はどこ？",
+    "choices": [
+      "リヨン",
+      "ニース",
+      "マルセイユ",
+      "パリ"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「パリ」です。"
+  },
+  {
+    "id": 6027,
+    "question": "南米大陸を南北に貫く、世界最長の山脈は？",
+    "choices": [
+      "ヒマラヤ山脈",
+      "アトラス山脈",
+      "ロッキー山脈",
+      "アンデス山脈"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「アンデス山脈」です。"
+  },
+  {
+    "id": 6028,
+    "question": "インドの首都はどこ？",
+    "choices": [
+      "ニューデリー",
+      "チェンナイ",
+      "ムンバイ",
+      "コルカタ"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「ニューデリー」です。"
+  },
+  {
+    "id": 6029,
+    "question": "中国の首都はどこ？",
+    "choices": [
+      "北京",
+      "上海",
+      "広州",
+      "香港"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「北京」です。"
+  },
+  {
+    "id": 6030,
+    "question": "日本三景と呼ばれるのは、松島、天橋立とあと一つはどこ？",
+    "choices": [
+      "宮島（厳島）",
+      "富士山",
+      "兼六園",
+      "阿蘇山"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「宮島（厳島）」です。"
+  },
+  {
+    "id": 6031,
+    "question": "世界最大のサンゴ礁「グレート・バリア・リーフ」がある国は？",
+    "choices": [
+      "オーストラリア",
+      "フィリピン",
+      "モルディブ",
+      "インドネシア"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「オーストラリア」です。"
+  },
+  {
+    "id": 6032,
+    "question": "アフリカ最大の湖であるビクトリア湖は、何川の水源の1つ？",
+    "choices": [
+      "ニジェール川",
+      "コンゴ川",
+      "ザンベジ川",
+      "ナイル川"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「ナイル川」です。"
+  },
+  {
+    "id": 6033,
+    "question": "イタリアの首都はどこ？",
+    "choices": [
+      "ミラノ",
+      "フィレンツェ",
+      "ヴェネツィア",
+      "ローマ"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「ローマ」です。"
+  },
+  {
+    "id": 6034,
+    "question": "アラビア半島にある、面積が最も広い国は？",
+    "choices": [
+      "イエメン",
+      "サウジアラビア",
+      "アラブ首長国連邦",
+      "オマーン"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「サウジアラビア」です。"
+  },
+  {
+    "id": 6035,
+    "question": "ヨーロッパで最も長い川は？",
+    "choices": [
+      "ヴォルガ川",
+      "ライン川",
+      "ドナウ川",
+      "セーヌ川"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「ヴォルガ川」です。"
+  },
+  {
+    "id": 6036,
+    "question": "北アメリカ大陸にある「五大湖」のうち、最も面積が広いのは？",
+    "choices": [
+      "エリー湖",
+      "ヒューロン湖",
+      "スペリオル湖",
+      "ミシガン湖"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「スペリオル湖」です。"
+  },
+  {
+    "id": 6037,
+    "question": "エジプトの首都はどこ？",
+    "choices": [
+      "ルクソール",
+      "カイロ",
+      "アスワン",
+      "アレクサンドリア"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「カイロ」です。"
+  },
+  {
+    "id": 6038,
+    "question": "南半球に位置し、「氷の大陸」と呼ばれるのは？",
+    "choices": [
+      "アイスランド",
+      "南極大陸",
+      "グリーンランド",
+      "北極"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「南極大陸」です。"
+  },
+  {
+    "id": 6039,
+    "question": "日本海、オホーツク海、太平洋に面している日本の都道府県はどこ？",
+    "choices": [
+      "沖縄県",
+      "北海道",
+      "青森県",
+      "岩手県"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "geography",
+    "timeLimit": 10,
+    "explanation": "正解は「北海道」です。"
+  },
+  {
+    "id": 9000,
+    "question": "スリランカの首都「スリジャヤワルダナプラコッテ」の名前の最後にある「コッテ」は、現地の言葉でどういう意味？",
+    "choices": [
+      "勝利をもたらす",
+      "光り輝く",
+      "聖なる都",
+      "要塞"
+    ],
+    "answer": 3,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「要塞」です。"
+  },
+  {
+    "id": 9001,
+    "question": "フランスの哲学者ジャン＝ジャック・ルソーが、自身の5人の子供をすべて送ったとされるパリの孤児院の名前は？",
+    "choices": [
+      "オテル・デュー",
+      "ピティエ・サルペトリエール",
+      "アンファン・トゥルヴェ孤児院",
+      "サン＝ヴァンサン・ド・ポール孤児院"
+    ],
+    "answer": 2,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「アンファン・トゥルヴェ孤児院」です。"
+  },
+  {
+    "id": 9002,
+    "question": "1877年に火星の2つの衛星「フォボス」と「ダイモス」を発見したアメリカの天文学者は誰？",
+    "choices": [
+      "ジョヴァンニ・スキアパレッリ",
+      "アサフ・ホール",
+      "ウィリアム・ハーシェル",
+      "パーシヴァル・ローエル"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「アサフ・ホール」です。"
+  },
+  {
+    "id": 9003,
+    "question": "数学において、「エルミート行列」の固有値は常にどのような数になる？",
+    "choices": [
+      "複素数",
+      "自然数",
+      "純虚数",
+      "実数"
+    ],
+    "answer": 3,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「実数」です。"
+  },
+  {
+    "id": 9004,
+    "question": "国際標準化機構(ISO)が定める紙の寸法で、A0判の面積は正確に何平方メートルと定義されている？",
+    "choices": [
+      "1.5平方メートル",
+      "2平方メートル",
+      "3.14平方メートル",
+      "1平方メートル"
+    ],
+    "answer": 3,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「1平方メートル」です。"
+  },
+  {
+    "id": 9005,
+    "question": "ショパンの『練習曲作品25第11番』の通称は「木枯らし」ですが、『練習曲作品25第9番』の通称は何？",
+    "choices": [
+      "エオリアン・ハープ",
+      "蝶々",
+      "黒鍵",
+      "大洋"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「蝶々」です。"
+  },
+  {
+    "id": 9006,
+    "question": "アメリカの歴代大統領の中で唯一、大統領退任後に連邦最高裁判所長官を務めた人物は誰？",
+    "choices": [
+      "ジョン・クィンシー・アダムズ",
+      "ウィリアム・タフト",
+      "グロバー・クリーブランド",
+      "セオドア・ルーズベルト"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「ウィリアム・タフト」です。"
+  },
+  {
+    "id": 9007,
+    "question": "古代ギリシャの「医聖」ヒポクラテスが生まれたとされる、エーゲ海東部にある島はどこ？",
+    "choices": [
+      "サモス島",
+      "クレタ島",
+      "コス島",
+      "ロードス島"
+    ],
+    "answer": 2,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「コス島」です。"
+  },
+  {
+    "id": 9008,
+    "question": "1964年の東京オリンピックで、最終聖火ランナーを務めた坂井義則が生まれた日はいつ？",
+    "choices": [
+      "1945年8月9日",
+      "1945年8月15日",
+      "1941年12月8日",
+      "1945年8月6日"
+    ],
+    "answer": 3,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「1945年8月6日」です。"
+  },
+  {
+    "id": 9009,
+    "question": "人間の体にある「ランゲルハンス島」を発見したパウル・ランゲルハンスはどこの国の医学者？",
+    "choices": [
+      "オランダ",
+      "ドイツ",
+      "オーストリア",
+      "スイス"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「ドイツ」です。"
+  },
+  {
+    "id": 9010,
+    "question": "ノーベル賞の授賞式が行われる12月10日は、アルフレッド・ノーベルの何の日？",
+    "choices": [
+      "ダイナマイトの特許取得日",
+      "命日",
+      "誕生日",
+      "遺言書を書いた日"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「命日」です。"
+  },
+  {
+    "id": 9011,
+    "question": "原子番号118の元素「オガネソン」の由来となったロシアの物理学者ユーリ・オガネシアンは、2024年現在どのような人物？",
+    "choices": [
+      "キュリー夫人の弟子",
+      "存命中の人物",
+      "19世紀の人物",
+      "架空の神話上の人物"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「存命中の人物」です。"
+  },
+  {
+    "id": 9012,
+    "question": "フランス国旗の「トリコロール」で、旗竿側から順に正しい色の並びはどれ？",
+    "choices": [
+      "青・赤・白",
+      "白・青・赤",
+      "青・白・赤",
+      "赤・白・青"
+    ],
+    "answer": 2,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「青・白・赤」です。"
+  },
+  {
+    "id": 9013,
+    "question": "「相対性理論」を発表したアインシュタインが、かつて特許局の職員として働いていたスイスの都市はどこ？",
+    "choices": [
+      "バーゼル",
+      "チューリッヒ",
+      "ベルン",
+      "ジュネーヴ"
+    ],
+    "answer": 2,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「ベルン」です。"
+  },
+  {
+    "id": 9014,
+    "question": "バレーボールの国際試合において、アンテナ間の距離は正確に何メートルと定められている？",
+    "choices": [
+      "9メートル",
+      "10メートル",
+      "8メートル",
+      "12メートル"
+    ],
+    "answer": 0,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「9メートル」です。"
+  },
+  {
+    "id": 9015,
+    "question": "夏目漱石の小説『坊っちゃん』で、主人公が赴任した中学校があるのは現在の何県？",
+    "choices": [
+      "香川県",
+      "長崎県",
+      "熊本県",
+      "愛媛県"
+    ],
+    "answer": 3,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「愛媛県」です。"
+  },
+  {
+    "id": 9016,
+    "question": "世界最大の砂漠であるサハラ砂漠の「サハラ」とは、アラビア語でどういう意味？",
+    "choices": [
+      "熱い",
+      "砂漠",
+      "死",
+      "海"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「砂漠」です。"
+  },
+  {
+    "id": 9017,
+    "question": "音楽のテンポ記号で、「アンダンテ」と「モデラート」では一般にどちらが速い？",
+    "choices": [
+      "曲によって入れ替わる",
+      "モデラート",
+      "アンダンテ",
+      "全く同じ速さ"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「モデラート」です。"
+  },
+  {
+    "id": 9018,
+    "question": "日本国憲法の原本に押されている天皇の印「御璽（ぎょじ）」は、一辺およそ何センチメートルの金印？",
+    "choices": [
+      "約5cm",
+      "約15cm",
+      "約9cm",
+      "約12cm"
+    ],
+    "answer": 2,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「約9cm」です。"
+  },
+  {
+    "id": 9019,
+    "question": "カクテルの「マルガリータ」を考案したとされる人物の出身国はどこ？",
+    "choices": [
+      "スペイン",
+      "メキシコ",
+      "アメリカ",
+      "イタリア"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「メキシコ」です。"
+  },
+  {
+    "id": 9020,
+    "question": "イギリスの小説家アガサ・クリスティが失踪事件を起こした際、偽名として使っていた名前は？",
+    "choices": [
+      "アリアドネ・オリヴァ",
+      "メアリ・ウェストマコット",
+      "テレサ・ニール",
+      "ジェーン・マープル"
+    ],
+    "answer": 2,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「テレサ・ニール」です。"
+  },
+  {
+    "id": 9021,
+    "question": "植物の光合成で、チラコイド膜上で行われる光化学反応のうち、最初に光を吸収する反応系は何？",
+    "choices": [
+      "光化学系I",
+      "光化学系II",
+      "クエン酸回路",
+      "カルビン回路"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「光化学系II」です。"
+  },
+  {
+    "id": 9022,
+    "question": "元素記号「Pr」で表される、ギリシャ語で「緑の双子」を意味する元素は何？",
+    "choices": [
+      "プラセオジム",
+      "プロトアクチニウム",
+      "プロメチウム",
+      "パラジウム"
+    ],
+    "answer": 0,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「プラセオジム」です。"
+  },
+  {
+    "id": 9023,
+    "question": "第1回アカデミー賞で最優秀作品賞を受賞した、第一次世界大戦を舞台にしたサイレント映画のタイトルは？",
+    "choices": [
+      "『市民ケーン』",
+      "『第七天国』",
+      "『サンライズ』",
+      "『つばさ』"
+    ],
+    "answer": 3,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「『つばさ』」です。"
+  },
+  {
+    "id": 9024,
+    "question": "フランスの王妃マリー・アントワネットが処刑される直前、死刑執行人の足を踏んでしまい放ったとされる最期の言葉は？",
+    "choices": [
+      "私を早く殺しなさい",
+      "わざとではありませんのよ",
+      "王妃らしく死ぬわ",
+      "パンがないならお菓子を"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「わざとではありませんのよ」です。"
+  },
+  {
+    "id": 9025,
+    "question": "オゾン層の破壊物質であるフロンガスを世界で初めて合成したアメリカの化学者は誰？",
+    "choices": [
+      "トマス・ミジリー",
+      "ウィラード・リビー",
+      "ギルバート・ルイス",
+      "ライナス・ポーリング"
+    ],
+    "answer": 0,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「トマス・ミジリー」です。"
+  },
+  {
+    "id": 9026,
+    "question": "将棋のタイトル戦「竜王戦」で、竜王の座を連続5期、または通算7期獲得した者に与えられる称号は？",
+    "choices": [
+      "名誉竜王",
+      "竜王位",
+      "永世竜王",
+      "大竜王"
+    ],
+    "answer": 2,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「永世竜王」です。"
+  },
+  {
+    "id": 9027,
+    "question": "ギリシャ神話で、ゼウスの頭が割れてそこから完全武装した姿で誕生したとされる知恵の女神は誰？",
+    "choices": [
+      "アフロディーテ",
+      "アテナ",
+      "アルテミス",
+      "ヘラ"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「アテナ」です。"
+  },
+  {
+    "id": 9028,
+    "question": "日本で最初に「カレーライス」という言葉を辞書に載せたと言われている蘭学者は誰？",
+    "choices": [
+      "杉田玄白",
+      "福沢諭吉",
+      "緒方洪庵",
+      "大槻玄沢"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「福沢諭吉」です。"
+  },
+  {
+    "id": 9029,
+    "question": "旧約聖書に登場する「ノアの箱舟」が、大洪水の後に行き着いたとされる山の名前は？",
+    "choices": [
+      "シナイ山",
+      "オリーブ山",
+      "アララト山",
+      "カルメル山"
+    ],
+    "answer": 2,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「アララト山」です。"
+  },
+  {
+    "id": 9030,
+    "question": "ロシア語で「平和」や「世界」を意味する言葉で、かつてソ連が運用していた宇宙ステーションの名前にもなったのは？",
+    "choices": [
+      "ミール",
+      "サリュート",
+      "ソユーズ",
+      "ボストーク"
+    ],
+    "answer": 0,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「ミール」です。"
+  },
+  {
+    "id": 9031,
+    "question": "モーツァルトの最後の交響曲第41番につけられた通称は「ジュピター」ですが、これは誰が名付けたと言われている？",
+    "choices": [
+      "ヨハン・ペーター・ザロモン",
+      "アントニオ・サリエリ",
+      "ルートヴィヒ・ヴァン・ベートーヴェン",
+      "モーツァルト本人"
+    ],
+    "answer": 0,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「ヨハン・ペーター・ザロモン」です。"
+  },
+  {
+    "id": 9032,
+    "question": "ダーウィンがビーグル号での航海中、進化論の着想を得たことで有名なガラパゴス諸島は、現在どこの国の領土？",
+    "choices": [
+      "ペルー",
+      "コロンビア",
+      "チリ",
+      "エクアドル"
+    ],
+    "answer": 3,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「エクアドル」です。"
+  },
+  {
+    "id": 9033,
+    "question": "仏教における「三毒」とは、貪（とん）、瞋（じん）とあと一つは何？",
+    "choices": [
+      "癡（ち）",
+      "悪（あく）",
+      "疑（ぎ）",
+      "慢（まん）"
+    ],
+    "answer": 0,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「癡（ち）」です。"
+  },
+  {
+    "id": 9034,
+    "question": "原子番号1の元素は水素ですが、アルファベット順に並べたときに最初にくる元素（Actinium）の原子番号はいくつ？",
+    "choices": [
+      "8",
+      "89",
+      "1",
+      "13"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「89」です。"
+  },
+  {
+    "id": 9035,
+    "question": "シェイクスピアの悲劇『ハムレット』の舞台となっているデンマークの城の名前は？",
+    "choices": [
+      "ローゼンボー城",
+      "クロンボー城",
+      "アマリエンボー宮殿",
+      "フレデリクスボー城"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「クロンボー城」です。"
+  },
+  {
+    "id": 9036,
+    "question": "人間の歯の中で最も奥に生える「親知らず」は、正式な医学用語で何という？",
+    "choices": [
+      "第二大臼歯",
+      "第三大臼歯",
+      "第一小臼歯",
+      "犬歯"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「第三大臼歯」です。"
+  },
+  {
+    "id": 9037,
+    "question": "1889年のパリ万博に合わせて建設されたエッフェル塔の、建設当時の高さは約何メートルだった？",
+    "choices": [
+      "312メートル",
+      "300メートル",
+      "330メートル",
+      "324メートル"
+    ],
+    "answer": 0,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「312メートル」です。"
+  },
+  {
+    "id": 9038,
+    "question": "国連憲章が採択された「サンフランシスコ会議」が行われたのは西暦何年？",
+    "choices": [
+      "1948年",
+      "1944年",
+      "1945年",
+      "1946年"
+    ],
+    "answer": 2,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「1945年」です。"
+  },
+  {
+    "id": 9039,
+    "question": "南米のチリとアルゼンチンの国境に位置し、「世界で最も高い活火山」とされる山の名前は？",
+    "choices": [
+      "オホス・デル・サラード",
+      "チンボラソ",
+      "コトパクシ",
+      "アコンカグア"
+    ],
+    "answer": 0,
+    "difficulty": "hell",
+    "genre": "general",
+    "timeLimit": 15,
+    "explanation": "正解は「オホス・デル・サラード」です。"
+  },
+  {
+    "id": 10000,
+    "question": "清水エスパルスのチームカラーは何色？",
+    "choices": [
+      "イエロー",
+      "オレンジ",
+      "レッド",
+      "ブルー"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「オレンジ」です。"
+  },
+  {
+    "id": 10001,
+    "question": "清水エスパルスのホームスタジアムの名称は？",
+    "choices": [
+      "エコパスタジアム",
+      "IAIスタジアム日本平",
+      "ヤマハスタジアム",
+      "富士山スタジアム"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「IAIスタジアム日本平」です。"
+  },
+  {
+    "id": 10002,
+    "question": "清水エスパルスの公式マスコットキャラクターの名前は？",
+    "choices": [
+      "ガンズくん",
+      "パルちゃん",
+      "ふろん太",
+      "ジュビロくん"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「パルちゃん」です。"
+  },
+  {
+    "id": 10003,
+    "question": "Jリーグ発足時の「オリジナル10」の中で、唯一母体企業を持たずに誕生したクラブは？",
+    "choices": [
+      "清水エスパルス",
+      "鹿島アントラーズ",
+      "横浜マリノス",
+      "浦和レッズ"
+    ],
+    "answer": 0,
+    "difficulty": "easy",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「清水エスパルス」です。"
+  },
+  {
+    "id": 10004,
+    "question": "清水エスパルスのエンブレムに描かれている主なモチーフは地球儀と何？",
+    "choices": [
+      "海",
+      "富士山",
+      "太陽",
+      "サッカーボール"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「富士山」です。"
+  },
+  {
+    "id": 10005,
+    "question": "パルちゃんの恋人として登場する女の子のマスコットキャラクターの名前は？",
+    "choices": [
+      "サンちゃん",
+      "ミーヤ",
+      "ピカルちゃん",
+      "マリンちゃん"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「ピカルちゃん」です。"
+  },
+  {
+    "id": 10006,
+    "question": "「エスパルス（S-PULSE）」の「S」には、Shizuoka、Shimizuとあと一つ何の意味が含まれている？",
+    "choices": [
+      "Strong",
+      "Speed",
+      "Smile",
+      "Soccer"
+    ],
+    "answer": 3,
+    "difficulty": "easy",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「Soccer」です。"
+  },
+  {
+    "id": 10007,
+    "question": "清水エスパルスの地元であり「サッカーのまち」として知られるのは現在の静岡市何区？",
+    "choices": [
+      "駿東区",
+      "駿河区",
+      "葵区",
+      "清水区"
+    ],
+    "answer": 3,
+    "difficulty": "easy",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「清水区」です。"
+  },
+  {
+    "id": 10008,
+    "question": "清水エスパルスがJリーグに加盟したのは西暦何年？",
+    "choices": [
+      "1992年",
+      "1998年",
+      "1993年",
+      "1990年"
+    ],
+    "answer": 0,
+    "difficulty": "easy",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「1992年」です。"
+  },
+  {
+    "id": 10009,
+    "question": "清水エスパルスのオフィシャルチアリーダーチームの名前は？",
+    "choices": [
+      "チアグランパス",
+      "オレンジチアーズ",
+      "トリコロールマーメイズ",
+      "オレンジウェーブ"
+    ],
+    "answer": 3,
+    "difficulty": "easy",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「オレンジウェーブ」です。"
+  },
+  {
+    "id": 10010,
+    "question": "エスパルスが獲得した初めてのメジャータイトル（1996年）は何の大会？",
+    "choices": [
+      "天皇杯",
+      "Jリーグカップ（ナビスコ杯）",
+      "J1リーグ",
+      "アジアカップウィナーズカップ"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「Jリーグカップ（ナビスコ杯）」です。"
+  },
+  {
+    "id": 10011,
+    "question": "2001年にエスパルスが優勝した天皇杯で、決勝戦の対戦相手はどこだった？",
+    "choices": [
+      "鹿島アントラーズ",
+      "横浜F・マリノス",
+      "ジュビロ磐田",
+      "セレッソ大阪"
+    ],
+    "answer": 3,
+    "difficulty": "normal",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「セレッソ大阪」です。"
+  },
+  {
+    "id": 10012,
+    "question": "1999年のJ1リーグ・セカンドステージで優勝を果たした当時の監督は誰？",
+    "choices": [
+      "オズワルド・アルディレス",
+      "スティーブ・ペリマン",
+      "長谷川健太",
+      "エメルソン・レオン"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「スティーブ・ペリマン」です。"
+  },
+  {
+    "id": 10013,
+    "question": "清水エスパルスのアカデミー（ユース）出身で、海外クラブでも活躍した元日本代表のFWは？",
+    "choices": [
+      "岡崎慎司",
+      "香川真司",
+      "大迫勇也",
+      "本田圭佑"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「岡崎慎司」です。"
+  },
+  {
+    "id": 10014,
+    "question": "2022年のJ1リーグで得点王に輝いたエスパルスのブラジル人FWは誰？",
+    "choices": [
+      "カルリーニョス・ジュニオ",
+      "チアゴ・サンタナ",
+      "ドウグラス",
+      "マルキーニョス"
+    ],
+    "answer": 1,
+    "difficulty": "normal",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「チアゴ・サンタナ」です。"
+  },
+  {
+    "id": 10015,
+    "question": "エスパルスの背番号「0」をつけるのは誰？",
+    "choices": [
+      "パルちゃん",
+      "監督",
+      "キャプテン",
+      "サポーター"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「パルちゃん」です。"
+  },
+  {
+    "id": 10016,
+    "question": "清水エスパルスの初代監督を務めたブラジル人は誰？",
+    "choices": [
+      "エメルソン・レオン",
+      "トニーニョ・セレーゾ",
+      "ジーコ",
+      "ネルシーニョ"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「エメルソン・レオン」です。"
+  },
+  {
+    "id": 10017,
+    "question": "1993年のJリーグ開幕戦（対横浜フリューゲルス）で、エスパルスのJリーグ初ゴールを決めた選手は？",
+    "choices": [
+      "澤登正朗",
+      "長谷川健太",
+      "エドゥー",
+      "大榎克己"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「エドゥー」です。"
+  },
+  {
+    "id": 10018,
+    "question": "エスパルスのレジェンドで「ミスター・エスパルス」と呼ばれた背番号10の選手は？",
+    "choices": [
+      "伊東輝悦",
+      "三都主アレサンドロ",
+      "澤登正朗",
+      "市川大祐"
+    ],
+    "answer": 2,
+    "difficulty": "normal",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「澤登正朗」です。"
+  },
+  {
+    "id": 10019,
+    "question": "清水エスパルスとジュビロ磐田が対戦する、静岡県内のライバルマッチを何と呼ぶ？",
+    "choices": [
+      "静岡ダービー",
+      "富士山ダービー",
+      "するがダービー",
+      "東海ダービー"
+    ],
+    "answer": 0,
+    "difficulty": "normal",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「静岡ダービー」です。"
+  },
+  {
+    "id": 10020,
+    "question": "2000年にエスパルスが優勝した国際大会「アジアカップウィナーズカップ」の決勝の相手は？",
+    "choices": [
+      "アル・アイン",
+      "アル・ヒラル",
+      "アル・ザウラー",
+      "水原三星ブルーウィングス"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「アル・ザウラー」です。"
+  },
+  {
+    "id": 10021,
+    "question": "1996年ナビスコカップ決勝で、PK戦の末に勝利を収めた際、エスパルスのGKは誰だった？",
+    "choices": [
+      "西部洋平",
+      "権田修一",
+      "シジマール",
+      "真田雅則"
+    ],
+    "answer": 3,
+    "difficulty": "hard",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「真田雅則」です。"
+  },
+  {
+    "id": 10022,
+    "question": "アトランタ五輪の「マイアミの奇跡」でブラジル代表から決勝ゴールを奪った、当時エスパルス所属の選手は？",
+    "choices": [
+      "前園真聖",
+      "松田直樹",
+      "中田英寿",
+      "伊東輝悦"
+    ],
+    "answer": 3,
+    "difficulty": "hard",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「伊東輝悦」です。"
+  },
+  {
+    "id": 10023,
+    "question": "かつてエスパルスに在籍し、「クモ男」と呼ばれた長い腕が特徴のブラジル人GKは？",
+    "choices": [
+      "ランパル",
+      "ヴァンズワム",
+      "シジマール",
+      "ディド"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「シジマール」です。"
+  },
+  {
+    "id": 10024,
+    "question": "2011年、アーセナルなどで活躍した後にエスパルスに電撃加入した元スウェーデン代表選手は？",
+    "choices": [
+      "ヘンリク・ラーション",
+      "ズラタン・イブラヒモビッチ",
+      "フレドリック・リュングベリ",
+      "オロフ・メルベリ"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「フレドリック・リュングベリ」です。"
+  },
+  {
+    "id": 10025,
+    "question": "エスパルスのホームスタジアム「IAIスタジアム日本平」のピッチサイズ（縦×横）は？",
+    "choices": [
+      "120m × 90m",
+      "100m × 64m",
+      "105m × 68m",
+      "110m × 75m"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「105m × 68m」です。"
+  },
+  {
+    "id": 10026,
+    "question": "エスパルスの初代ユニフォームに採用されていた、世界地図の柄を手がけたスポーツブランドはどこ？",
+    "choices": [
+      "アシックス",
+      "アンブロ",
+      "プーマ",
+      "ミズノ"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「プーマ」です。"
+  },
+  {
+    "id": 10027,
+    "question": "1998年フランスW杯にエスパルスから選出された日本代表選手は、伊東輝悦とあと一人は誰？",
+    "choices": [
+      "名波浩",
+      "服部年宏",
+      "市川大祐",
+      "澤登正朗"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「市川大祐」です。"
+  },
+  {
+    "id": 10028,
+    "question": "2006年のJ1リーグで新人王を獲得し、「魔法使い」と呼ばれたエスパルスの元日本代表MFは？",
+    "choices": [
+      "小野伸二",
+      "枝村匠馬",
+      "兵働昭弘",
+      "藤本淳吾"
+    ],
+    "answer": 3,
+    "difficulty": "hard",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「藤本淳吾」です。"
+  },
+  {
+    "id": 10029,
+    "question": "2015年にエスパルスが初めてJ2降格を喫した際の監督は誰？",
+    "choices": [
+      "アフシン・ゴトビ",
+      "大榎克己",
+      "田坂和昭",
+      "小林伸二"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "genre": "soccer",
+    "timeLimit": 10,
+    "explanation": "正解は「田坂和昭」です。"
+  },
+  {
+    "id": 10030,
+    "question": "エスパルスのマスコット「パルちゃん」の耳のような羽は、公式設定で何と呼ばれている？",
+    "choices": [
+      "フライング・イヤー",
+      "パル・ウイング",
+      "パル・アンテナ",
+      "オレンジ・フェザー"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "soccer",
+    "timeLimit": 15,
+    "explanation": "正解は「パル・ウイング」です。"
+  },
+  {
+    "id": 10031,
+    "question": "1992年に開催された第1回Jリーグカップ（ナビスコ杯）で、エスパルスの最初の公式戦の対戦相手はどこだった？",
+    "choices": [
+      "ヴェルディ川崎",
+      "名古屋グランパスエイト",
+      "横浜マリノス",
+      "サンフレッチェ広島"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "soccer",
+    "timeLimit": 15,
+    "explanation": "正解は「名古屋グランパスエイト」です。"
+  },
+  {
+    "id": 10032,
+    "question": "1999年のJ1セカンドステージ優勝を決めた試合で、澤登正朗が同点FKを決める要因となったファウルを受けた選手は？",
+    "choices": [
+      "安藤正裕",
+      "森岡隆三",
+      "アレックス",
+      "久保山由清"
+    ],
+    "answer": 3,
+    "difficulty": "hell",
+    "genre": "soccer",
+    "timeLimit": 15,
+    "explanation": "正解は「久保山由清」です。"
+  },
+  {
+    "id": 10033,
+    "question": "「エスパルス」のクラブ名が決定する前、一般公募で最も多かったクラブ名の候補は何だった？",
+    "choices": [
+      "清水FC",
+      "清水オーシャンズ",
+      "清水シーガルズ",
+      "清水オレンジ"
+    ],
+    "answer": 0,
+    "difficulty": "hell",
+    "genre": "soccer",
+    "timeLimit": 15,
+    "explanation": "正解は「清水FC」です。"
+  },
+  {
+    "id": 10034,
+    "question": "ピカルちゃんの背番号「77」の由来となった、ピカルちゃんの誕生日はいつ？",
+    "choices": [
+      "7月7日",
+      "7月27日",
+      "1月7日",
+      "7月17日"
+    ],
+    "answer": 0,
+    "difficulty": "hell",
+    "genre": "soccer",
+    "timeLimit": 15,
+    "explanation": "正解は「7月7日」です。"
+  },
+  {
+    "id": 10035,
+    "question": "エスパルスの応援で歌われる有名なチャント「グリコ」の原曲は、どこの国の民謡？",
+    "choices": [
+      "イギリス",
+      "ロシア",
+      "アメリカ",
+      "フランス"
+    ],
+    "answer": 2,
+    "difficulty": "hell",
+    "genre": "soccer",
+    "timeLimit": 15,
+    "explanation": "正解は「アメリカ」です。"
+  },
+  {
+    "id": 10036,
+    "question": "1994年のサントリーシリーズ（第1ステージ）で、エスパルスが記録したJリーグタイ（当時）となる連続無失点記録の試合数は？",
+    "choices": [
+      "5試合連続",
+      "7試合連続",
+      "9試合連続",
+      "11試合連続"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "soccer",
+    "timeLimit": 15,
+    "explanation": "正解は「7試合連続」です。"
+  },
+  {
+    "id": 10037,
+    "question": "2002年日韓W杯の際、ブラジル代表が練習用として利用したエスパルスの施設は？",
+    "choices": [
+      "IAIスタジアム日本平",
+      "草薙陸上競技場",
+      "三保グラウンド",
+      "清水ナショナルトレーニングセンター"
+    ],
+    "answer": 2,
+    "difficulty": "hell",
+    "genre": "soccer",
+    "timeLimit": 15,
+    "explanation": "正解は「三保グラウンド」です。"
+  },
+  {
+    "id": 10038,
+    "question": "エスパルスの歴代背番号9番の中で、J1リーグで最も多く得点を挙げた選手は誰？",
+    "choices": [
+      "長谷川健太",
+      "チョ・ジェジン",
+      "鄭大世",
+      "マルキーニョス"
+    ],
+    "answer": 1,
+    "difficulty": "hell",
+    "genre": "soccer",
+    "timeLimit": 15,
+    "explanation": "正解は「チョ・ジェジン」です。"
+  },
+  {
+    "id": 10039,
+    "question": "パルちゃんの足のサイズ（靴のサイズ）は、設定上何センチとされている？",
+    "choices": [
+      "25.5cm",
+      "33.3cm",
+      "28.0cm",
+      "30.5cm"
+    ],
+    "answer": 3,
+    "difficulty": "hell",
+    "genre": "soccer",
+    "timeLimit": 15,
+    "explanation": "正解は「30.5cm」です。"
+  }
+]
